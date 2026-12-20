@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vehicle Viewer</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/viewer.css">
+  <link rel="stylesheet" href="css/outline-loader.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/node_modules/three/build/three.module.js",
+      "three/addons/": "/node_modules/three/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <main id="stage" aria-label="3D vehicle view"></main>
+  <aside id="panel" class="panel" aria-label="Customisation"></aside>
+  <div id="info" class="info-card" hidden role="dialog" aria-label="Part details"></div>
+  <div id="loading" class="loading" role="status">
+    <div class="phase">Loading…</div>
+    <div class="bar"><span></span></div>
+  </div>
+  <div id="error" class="error" role="alert" hidden><span class="msg"></span><button aria-label="Dismiss">×</button></div>
+  <nav class="corner-links"><button id="parts-toggle" class="corner-btn" aria-controls="parts-drawer" aria-expanded="false" hidden>Parts catalog</button><a href="manager.html">Model manager</a></nav>
+</body>
+</html>

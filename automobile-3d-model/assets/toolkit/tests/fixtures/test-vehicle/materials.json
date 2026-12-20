@@ -1,0 +1,3275 @@
+{
+ "schema_version": "1.0.0",
+ "structural_legend": [
+  {
+   "material_class": "conventional_steel",
+   "label": "Conventional steel",
+   "color": "#ACB3BD",
+   "source": "sampled from R2 PDF legend"
+  },
+  {
+   "material_class": "ahss",
+   "label": "Advanced high-strength steel",
+   "color": "#585858",
+   "source": "sampled from R2 PDF legend"
+  },
+  {
+   "material_class": "uhss",
+   "label": "Ultra high-strength steel",
+   "color": "#FE0002",
+   "source": "sampled from R2 PDF legend"
+  },
+  {
+   "material_class": "press_hardened_steel",
+   "label": "Press-hardened steel",
+   "color": "#4D0084",
+   "source": "sampled from R2 PDF legend"
+  },
+  {
+   "material_class": "aluminum_sheet",
+   "label": "Aluminum sheet",
+   "color": "#73AD49",
+   "source": "sampled from R2 PDF legend"
+  },
+  {
+   "material_class": "aluminum_casting",
+   "label": "Aluminum casting",
+   "color": "#1DE092",
+   "source": "sampled from R2 PDF legend"
+  },
+  {
+   "material_class": "plastic_composite",
+   "label": "Plastic / composite",
+   "color": "#FFFF01",
+   "source": "sampled from R2 PDF legend"
+  },
+  {
+   "material_class": "cast_iron",
+   "label": "Cast iron (brakes)",
+   "color": "#8C5A3C",
+   "source": "chosen (not in PDF legend)"
+  },
+  {
+   "material_class": "rubber",
+   "label": "Rubber",
+   "color": "#2B2B2B",
+   "source": "chosen (not in PDF legend)"
+  },
+  {
+   "material_class": "glass",
+   "label": "Glass",
+   "color": "#7FD3FF",
+   "source": "chosen (not in PDF legend)"
+  },
+  {
+   "material_class": "battery",
+   "label": "Battery pack enclosure",
+   "color": "#FF8C1A",
+   "source": "chosen (not in PDF legend)"
+  },
+  {
+   "material_class": "electric_motor",
+   "label": "Electric drive unit",
+   "color": "#B967FF",
+   "source": "chosen (not in PDF legend)"
+  }
+ ],
+ "structural_overlay_note": "Overlay colours reproduce the R2 Material Matrix legend so the structure view can be compared with the source document; non-PDF classes use distinct hues.",
+ "materials": [
+  {
+   "id": "mat-conventional-steel",
+   "name": "Conventional steel (bare)",
+   "material_class": "conventional_steel",
+   "category": "structure",
+   "pbr": {
+    "baseColor": "#9aa0a6",
+    "metalness": 0.6,
+    "roughness": 0.55,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "analogy_r2",
+    "source_ref": "R2 Material Matrix legend (ingest/material-taxonomy.json)",
+    "confidence": 0.4
+   },
+   "structural_overlay_color": "#ACB3BD"
+  },
+  {
+   "id": "mat-ahss",
+   "name": "Advanced high-strength steel (bare)",
+   "material_class": "ahss",
+   "category": "structure",
+   "pbr": {
+    "baseColor": "#7d838a",
+    "metalness": 0.6,
+    "roughness": 0.5,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "analogy_r2",
+    "source_ref": "R2 Material Matrix legend (ingest/material-taxonomy.json)",
+    "confidence": 0.4
+   },
+   "structural_overlay_color": "#585858"
+  },
+  {
+   "id": "mat-uhss",
+   "name": "Ultra high-strength steel (bare)",
+   "material_class": "uhss",
+   "category": "structure",
+   "pbr": {
+    "baseColor": "#6f757c",
+    "metalness": 0.6,
+    "roughness": 0.48,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "analogy_r2",
+    "source_ref": "R2 Material Matrix legend (ingest/material-taxonomy.json)",
+    "confidence": 0.4
+   },
+   "structural_overlay_color": "#FE0002"
+  },
+  {
+   "id": "mat-press-hardened-steel",
+   "name": "Press-hardened steel (bare)",
+   "material_class": "press_hardened_steel",
+   "category": "structure",
+   "pbr": {
+    "baseColor": "#5f646b",
+    "metalness": 0.55,
+    "roughness": 0.55,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "analogy_r2",
+    "source_ref": "R2 Material Matrix legend (ingest/material-taxonomy.json)",
+    "confidence": 0.4
+   },
+   "structural_overlay_color": "#4D0084"
+  },
+  {
+   "id": "mat-aluminum-sheet",
+   "name": "Aluminum sheet (bare)",
+   "material_class": "aluminum_sheet",
+   "category": "structure",
+   "pbr": {
+    "baseColor": "#c3c7cc",
+    "metalness": 0.9,
+    "roughness": 0.42,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "analogy_r2",
+    "source_ref": "R2 Material Matrix legend (ingest/material-taxonomy.json)",
+    "confidence": 0.4
+   },
+   "structural_overlay_color": "#73AD49"
+  },
+  {
+   "id": "mat-aluminum-casting",
+   "name": "Aluminum casting (bare)",
+   "material_class": "aluminum_casting",
+   "category": "structure",
+   "pbr": {
+    "baseColor": "#a9adb2",
+    "metalness": 0.85,
+    "roughness": 0.6,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "analogy_r2",
+    "source_ref": "R2 Material Matrix legend (ingest/material-taxonomy.json)",
+    "confidence": 0.4
+   },
+   "structural_overlay_color": "#1DE092"
+  },
+  {
+   "id": "mat-plastic-composite",
+   "name": "Plastic / composite (bare)",
+   "material_class": "plastic_composite",
+   "category": "structure",
+   "pbr": {
+    "baseColor": "#2a2b2d",
+    "metalness": 0,
+    "roughness": 0.7,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "analogy_r2",
+    "source_ref": "R2 Material Matrix legend (ingest/material-taxonomy.json)",
+    "confidence": 0.4
+   },
+   "structural_overlay_color": "#FFFF01"
+  },
+  {
+   "id": "mat-battery-enclosure",
+   "name": "Battery enclosure (coated aluminium)",
+   "material_class": "battery",
+   "category": "structure",
+   "pbr": {
+    "baseColor": "#3a3d42",
+    "metalness": 0.5,
+    "roughness": 0.6,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#FF8C1A"
+  },
+  {
+   "id": "mat-drive-unit",
+   "name": "Drive unit housing (cast aluminium)",
+   "material_class": "electric_motor",
+   "category": "metal_finish",
+   "pbr": {
+    "baseColor": "#8d9196",
+    "metalness": 0.85,
+    "roughness": 0.5,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#B967FF"
+  },
+  {
+   "id": "mat-suspension-steel",
+   "name": "Suspension steel (e-coat black)",
+   "material_class": "ahss",
+   "category": "structure",
+   "pbr": {
+    "baseColor": "#1d1e20",
+    "metalness": 0.4,
+    "roughness": 0.55,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#585858"
+  },
+  {
+   "id": "mat-brake-rotor",
+   "name": "Brake rotor (cast iron)",
+   "material_class": "cast_iron",
+   "category": "metal_finish",
+   "pbr": {
+    "baseColor": "#7a7c7e",
+    "metalness": 0.9,
+    "roughness": 0.35,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "brushed",
+    "scale_mm": 2,
+    "normalStrength": 0.6,
+    "tile_mm": [
+     60,
+     60
+    ],
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-brake-rotor_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-brake-rotor_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-brake-rotor_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      1.6666666666666667,
+      1.6666666666666667
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.2263,
+       0.2344,
+       0.2426
+      ],
+      "roughness": 0.3804,
+      "metalness": 0.9
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#8C5A3C"
+  },
+  {
+   "id": "mat-caliper",
+   "name": "Brake caliper (painted)",
+   "material_class": "aluminum_casting",
+   "category": "metal_finish",
+   "pbr": {
+    "baseColor": "#1a1a1a",
+    "metalness": 0.2,
+    "roughness": 0.35,
+    "clearcoat": 0.8,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#1DE092"
+  },
+  {
+   "id": "mat-tire-rubber",
+   "name": "Tire rubber",
+   "material_class": "rubber",
+   "category": "rubber",
+   "pbr": {
+    "baseColor": "#151515",
+    "metalness": 0,
+    "roughness": 0.88,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "rubber_grain",
+    "scale_mm": 3,
+    "normalStrength": 1,
+    "tile_mm": [
+     30,
+     30
+    ],
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-tire-rubber_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-tire-rubber_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-tire-rubber_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      3.3333333333333335,
+      3.3333333333333335
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.0089,
+       0.0089,
+       0.0089
+      ],
+      "roughness": 0.9558,
+      "metalness": 0
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#2B2B2B"
+  },
+  {
+   "id": "mat-seal-rubber",
+   "name": "Seals / weatherstrip",
+   "material_class": "rubber",
+   "category": "rubber",
+   "pbr": {
+    "baseColor": "#0d0d0d",
+    "metalness": 0,
+    "roughness": 0.8,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "rubber_grain",
+    "scale_mm": 3,
+    "normalStrength": 0.6,
+    "tile_mm": [
+     30,
+     30
+    ],
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-seal-rubber_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-seal-rubber_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-seal-rubber_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      3.3333333333333335,
+      3.3333333333333335
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.0048,
+       0.0048,
+       0.0048
+      ],
+      "roughness": 0.8689,
+      "metalness": 0
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#2B2B2B"
+  },
+  {
+   "id": "mat-wheel-alloy",
+   "name": "Wheel alloy (machined grey)",
+   "material_class": "aluminum_casting",
+   "category": "metal_finish",
+   "pbr": {
+    "baseColor": "#8e9297",
+    "metalness": 0.95,
+    "roughness": 0.28,
+    "clearcoat": 0.6,
+    "clearcoatRoughness": 0.08,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#1DE092"
+  },
+  {
+   "id": "mat-plastic-textured-black",
+   "name": "Textured black plastic",
+   "material_class": "plastic_composite",
+   "category": "plastic",
+   "pbr": {
+    "baseColor": "#1b1c1e",
+    "metalness": 0,
+    "roughness": 0.78,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "textured_plastic",
+    "scale_mm": 1.5,
+    "normalStrength": 1,
+    "tile_mm": [
+     24,
+     24
+    ],
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-plastic-textured-black_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-plastic-textured-black_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-plastic-textured-black_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      4.166666666666667,
+      4.166666666666667
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.0129,
+       0.0137,
+       0.0153
+      ],
+      "roughness": 0.8063,
+      "metalness": 0
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#FFFF01"
+  },
+  {
+   "id": "mat-plastic-gloss-black",
+   "name": "Gloss black plastic",
+   "material_class": "plastic_composite",
+   "category": "plastic",
+   "pbr": {
+    "baseColor": "#060606",
+    "metalness": 0,
+    "roughness": 0.12,
+    "clearcoat": 1,
+    "clearcoatRoughness": 0.03,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#FFFF01"
+  },
+  {
+   "id": "mat-trim-satin-metal",
+   "name": "Satin metal trim",
+   "material_class": "aluminum_sheet",
+   "category": "trim",
+   "pbr": {
+    "baseColor": "#b9bcbf",
+    "metalness": 1,
+    "roughness": 0.32,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "brushed",
+    "scale_mm": 1,
+    "normalStrength": 0.35,
+    "tile_mm": [
+     60,
+     60
+    ],
+    "variants": [
+     {
+      "id": "knurled",
+      "match": "__scroll-wheel|step-pads|__tread",
+      "kind": "knurled",
+      "tile_mm": [
+       16,
+       16
+      ],
+      "normalStrength": 1
+     }
+    ],
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-trim-satin-metal_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-trim-satin-metal_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-trim-satin-metal_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      1.6666666666666667,
+      1.6666666666666667
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.5641,
+       0.5848,
+       0.6058
+      ],
+      "roughness": 0.3478,
+      "metalness": 1
+     },
+     "variants": {
+      "knurled": {
+       "basecolor": "../../../models/rivian-r1t/build/textures/mat-trim-satin-metal~knurled_basecolor.png",
+       "normal": "../../../models/rivian-r1t/build/textures/mat-trim-satin-metal~knurled_normal.png",
+       "orm": "../../../models/rivian-r1t/build/textures/mat-trim-satin-metal~knurled_orm.png",
+       "repeat": [
+        6.25,
+        6.25
+       ]
+      }
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#73AD49"
+  },
+  {
+   "id": "mat-trim-brushed-aluminum",
+   "name": "Brushed aluminium trim",
+   "material_class": "aluminum_sheet",
+   "category": "trim",
+   "pbr": {
+    "baseColor": "#c9ccce",
+    "metalness": 1,
+    "roughness": 0.25,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "brushed",
+    "scale_mm": 1,
+    "normalStrength": 0.8,
+    "tile_mm": [
+     60,
+     60
+    ],
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-trim-brushed-aluminum_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-trim-brushed-aluminum_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-trim-brushed-aluminum_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      1.6666666666666667,
+      1.6666666666666667
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.6792,
+       0.7021,
+       0.7177
+      ],
+      "roughness": 0.2717,
+      "metalness": 1
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#73AD49"
+  },
+  {
+   "id": "mat-trim-anodized-dark",
+   "name": "Dark anodized trim",
+   "material_class": "aluminum_sheet",
+   "category": "trim",
+   "pbr": {
+    "baseColor": "#2e3033",
+    "metalness": 0.9,
+    "roughness": 0.35,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#73AD49"
+  },
+  {
+   "id": "mat-chrome",
+   "name": "Chrome",
+   "material_class": "conventional_steel",
+   "category": "trim",
+   "pbr": {
+    "baseColor": "#f2f2f2",
+    "metalness": 1,
+    "roughness": 0.05,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#ACB3BD"
+  },
+  {
+   "id": "mat-glass-clear",
+   "name": "Glass (clear)",
+   "material_class": "glass",
+   "category": "glass",
+   "pbr": {
+    "baseColor": "#ffffff",
+    "metalness": 0,
+    "roughness": 0.03,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 1,
+    "ior": 1.52,
+    "thickness": 4,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#7FD3FF"
+  },
+  {
+   "id": "mat-glass-windshield",
+   "name": "Glass (windshield, slight green)",
+   "material_class": "glass",
+   "category": "glass",
+   "pbr": {
+    "baseColor": "#e6f2ec",
+    "metalness": 0,
+    "roughness": 0.03,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0.95,
+    "ior": 1.52,
+    "thickness": 5,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#7FD3FF"
+  },
+  {
+   "id": "mat-glass-privacy",
+   "name": "Glass (privacy tint)",
+   "material_class": "glass",
+   "category": "glass",
+   "pbr": {
+    "baseColor": "#3a4044",
+    "metalness": 0,
+    "roughness": 0.03,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0.55,
+    "ior": 1.52,
+    "thickness": 4,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#7FD3FF"
+  },
+  {
+   "id": "mat-glass-roof",
+   "name": "Glass roof (dark tint)",
+   "material_class": "glass",
+   "category": "glass",
+   "pbr": {
+    "baseColor": "#1c2226",
+    "metalness": 0.1,
+    "roughness": 0.03,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0.25,
+    "ior": 1.52,
+    "thickness": 5,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#7FD3FF"
+  },
+  {
+   "id": "mat-lamp-lens",
+   "name": "Lamp lens (clear polycarbonate)",
+   "material_class": "plastic_composite",
+   "category": "glass",
+   "pbr": {
+    "baseColor": "#ffffff",
+    "metalness": 0,
+    "roughness": 0.02,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0.9,
+    "ior": 1.58,
+    "thickness": 3,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#FFFF01"
+  },
+  {
+   "id": "mat-lamp-white",
+   "name": "Lamp emitter white (DRL)",
+   "material_class": "light",
+   "category": "light",
+   "pbr": {
+    "baseColor": "#ffffff",
+    "metalness": 0,
+    "roughness": 0.5,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#f4f8ff",
+    "emissiveIntensity": 3,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-lamp-amber",
+   "name": "Lamp emitter amber",
+   "material_class": "light",
+   "category": "light",
+   "pbr": {
+    "baseColor": "#ffb347",
+    "metalness": 0,
+    "roughness": 0.5,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#ff9a1f",
+    "emissiveIntensity": 2,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-lamp-red",
+   "name": "Lamp emitter red",
+   "material_class": "light",
+   "category": "light",
+   "pbr": {
+    "baseColor": "#ff2020",
+    "metalness": 0,
+    "roughness": 0.5,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#ff1010",
+    "emissiveIntensity": 2.5,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-lamp-housing",
+   "name": "Lamp housing (black)",
+   "material_class": "plastic_composite",
+   "category": "plastic",
+   "pbr": {
+    "baseColor": "#0b0b0c",
+    "metalness": 0.3,
+    "roughness": 0.4,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#FFFF01"
+  },
+  {
+   "id": "mat-leather-black",
+   "name": "Vegan leather (Black Mountain #26262A)",
+   "material_class": "fabric",
+   "category": "leather",
+   "pbr": {
+    "baseColor": "#26262a",
+    "metalness": 0,
+    "roughness": 0.55,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0.3,
+    "sheenColor": "#4a4a4a",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "leather_grain",
+    "scale_mm": 1.2,
+    "normalStrength": 0.9,
+    "tile_mm": [
+     40,
+     40
+    ],
+    "variants": [
+     {
+      "id": "perforated",
+      "match": "__pill",
+      "kind": "leather_perforated",
+      "tile_mm": [
+       28,
+       28
+      ],
+      "normalStrength": 1
+     }
+    ],
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-leather-black_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-leather-black_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-leather-black_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      2.5,
+      2.5
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.0236,
+       0.0236,
+       0.0282
+      ],
+      "roughness": 0.6058,
+      "metalness": 0
+     },
+     "variants": {
+      "perforated": {
+       "basecolor": "../../../models/rivian-r1t/build/textures/mat-leather-black~perforated_basecolor.png",
+       "normal": "../../../models/rivian-r1t/build/textures/mat-leather-black~perforated_normal.png",
+       "orm": "../../../models/rivian-r1t/build/textures/mat-leather-black~perforated_orm.png",
+       "repeat": [
+        3.5714285714285716,
+        3.5714285714285716
+       ]
+      }
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "ingest/reference-brief.md (sources/photos/*)",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-leather-sand",
+   "name": "Vegan leather (sand)",
+   "material_class": "fabric",
+   "category": "leather",
+   "pbr": {
+    "baseColor": "#c9b79c",
+    "metalness": 0,
+    "roughness": 0.55,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0.3,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "leather_grain",
+    "scale_mm": 1.2,
+    "normalStrength": 0.9,
+    "tile_mm": [
+     40,
+     40
+    ],
+    "variants": [
+     {
+      "id": "perforated",
+      "match": "__pill",
+      "kind": "leather_perforated",
+      "tile_mm": [
+       28,
+       28
+      ],
+      "normalStrength": 1
+     }
+    ],
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-leather-sand_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-leather-sand_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-leather-sand_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      2.5,
+      2.5
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.712,
+       0.5772,
+       0.4052
+      ],
+      "roughness": 0.6058,
+      "metalness": 0
+     },
+     "variants": {
+      "perforated": {
+       "basecolor": "../../../models/rivian-r1t/build/textures/mat-leather-sand~perforated_basecolor.png",
+       "normal": "../../../models/rivian-r1t/build/textures/mat-leather-sand~perforated_normal.png",
+       "orm": "../../../models/rivian-r1t/build/textures/mat-leather-sand~perforated_orm.png",
+       "repeat": [
+        3.5714285714285716,
+        3.5714285714285716
+       ]
+      }
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-fabric-knit",
+   "name": "Knit fabric (grey)",
+   "material_class": "fabric",
+   "category": "fabric",
+   "pbr": {
+    "baseColor": "#5b5d60",
+    "metalness": 0,
+    "roughness": 0.9,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0.6,
+    "sheenColor": "#9a9a9a",
+    "sheenRoughness": 0.8,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "weave",
+    "scale_mm": 2,
+    "normalStrength": 1,
+    "tile_mm": [
+     24,
+     24
+    ],
+    "params": {
+     "style": "knit"
+    },
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-fabric-knit_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-fabric-knit_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-fabric-knit_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      4.166666666666667,
+      4.166666666666667
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.1523,
+       0.1594,
+       0.1703
+      ],
+      "roughness": 0.9372,
+      "metalness": 0
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-wood-open-pore",
+   "name": "Open-pore walnut (#5A3B28)",
+   "material_class": "wood",
+   "category": "trim",
+   "pbr": {
+    "baseColor": "#5a3b28",
+    "metalness": 0,
+    "roughness": 0.55,
+    "clearcoat": 0.15,
+    "clearcoatRoughness": 0.5,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "wood_open_pore",
+    "scale_mm": 6,
+    "normalStrength": 1,
+    "tile_mm": [
+     480,
+     240
+    ],
+    "params": {
+     "species": "walnut"
+    },
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-wood-open-pore_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-wood-open-pore_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-wood-open-pore_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      0.20833333333333334,
+      0.4166666666666667
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.1431,
+       0.0642,
+       0.0322
+      ],
+      "roughness": 0.6444,
+      "metalness": 0
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "ingest/reference-brief.md (sources/photos/*)",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-carpet",
+   "name": "Carpet (#222326)",
+   "material_class": "fabric",
+   "category": "fabric",
+   "pbr": {
+    "baseColor": "#222326",
+    "metalness": 0,
+    "roughness": 1,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0.4,
+    "sheenColor": "#3a3a3a",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "carpet",
+    "scale_mm": 2,
+    "normalStrength": 1,
+    "tile_mm": [
+     40,
+     40
+    ],
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-carpet_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-carpet_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-carpet_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      2.5,
+      2.5
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.028,
+       0.0294,
+       0.034
+      ],
+      "roughness": 1,
+      "metalness": 0
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "ingest/reference-brief.md (sources/photos/*)",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-headliner",
+   "name": "Headliner knit (dark #2B2B2D)",
+   "material_class": "fabric",
+   "category": "fabric",
+   "pbr": {
+    "baseColor": "#2b2b2d",
+    "metalness": 0,
+    "roughness": 0.95,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0.4,
+    "sheenColor": "#444444",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "weave",
+    "scale_mm": 2,
+    "normalStrength": 1,
+    "tile_mm": [
+     40,
+     40
+    ],
+    "params": {
+     "style": "suede"
+    },
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-headliner_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-headliner_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-headliner_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      2.5,
+      2.5
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.0302,
+       0.0302,
+       0.0328
+      ],
+      "roughness": 0.9794,
+      "metalness": 0
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "ingest/reference-brief.md (sources/photos/*)",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-display",
+   "name": "Display screen (on)",
+   "material_class": "display",
+   "category": "display",
+   "pbr": {
+    "baseColor": "#06080b",
+    "metalness": 0,
+    "roughness": 0.08,
+    "clearcoat": 1,
+    "clearcoatRoughness": 0.02,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#22303d",
+    "emissiveIntensity": 0.35,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-stitching",
+   "name": "Contrast stitching",
+   "material_class": "fabric",
+   "category": "fabric",
+   "pbr": {
+    "baseColor": "#d8d3c8",
+    "metalness": 0,
+    "roughness": 0.8,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-body-underlay",
+   "name": "Panel-gap shadow / body inner",
+   "material_class": "plastic_composite",
+   "category": "plastic",
+   "pbr": {
+    "baseColor": "#050505",
+    "metalness": 0,
+    "roughness": 0.9,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#FFFF01"
+  },
+  {
+   "id": "mat-badge-placeholder",
+   "name": "Neutral badge placeholder (no logo)",
+   "material_class": "plastic_composite",
+   "category": "trim",
+   "pbr": {
+    "baseColor": "#2d2f31",
+    "metalness": 0.6,
+    "roughness": 0.3,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#FFFF01"
+  },
+  {
+   "id": "PAINT_BODY",
+   "name": "Body paint slot",
+   "material_class": "paint",
+   "category": "body",
+   "pbr": {
+    "baseColor": "#2f5d4e",
+    "metalness": 0,
+    "roughness": 0.35,
+    "clearcoat": 1,
+    "clearcoatRoughness": 0.03,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "paint_slot": true,
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "PAINT_ACCENT",
+   "name": "Accent paint slot (mirror caps, tailgate trim)",
+   "material_class": "paint",
+   "category": "body",
+   "pbr": {
+    "baseColor": "#1b1c1e",
+    "metalness": 0,
+    "roughness": 0.35,
+    "clearcoat": 1,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "paint_slot": true,
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "PAINT_CALIPER",
+   "name": "Caliper paint slot",
+   "material_class": "paint",
+   "category": "metal_finish",
+   "pbr": {
+    "baseColor": "#e6b422",
+    "metalness": 0,
+    "roughness": 0.3,
+    "clearcoat": 1,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "paint_slot": true,
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-tow-hook",
+   "name": "Tow hook (orange powder coat)",
+   "material_class": "ahss",
+   "category": "metal_finish",
+   "pbr": {
+    "baseColor": "#e8742a",
+    "metalness": 0.3,
+    "roughness": 0.4,
+    "clearcoat": 0.6,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "generic PBR",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#585858"
+  },
+  {
+   "id": "mat-plate",
+   "name": "License plate (blank, white reflective)",
+   "material_class": "aluminum_sheet",
+   "category": "trim",
+   "pbr": {
+    "baseColor": "#f4f4f0",
+    "metalness": 0.2,
+    "roughness": 0.35,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "generic PBR",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#73AD49"
+  },
+  {
+   "id": "mat-lamp-drl",
+   "name": "LED emitter - daytime running light (white)",
+   "material_class": "light",
+   "category": "light",
+   "pbr": {
+    "baseColor": "#f4f6f8",
+    "metalness": 0,
+    "roughness": 0.25,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#eef4ff",
+    "emissiveIntensity": 3,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "automotive LED lamp construction; generic PBR values",
+    "confidence": 0.5
+   },
+   "lamp": {
+    "function": "drl",
+    "off_base_color": "#8a9097",
+    "on_emissive": "#eef4ff",
+    "on_intensity": 3
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-lamp-low",
+   "name": "LED projector - low/high beam (white)",
+   "material_class": "light",
+   "category": "light",
+   "pbr": {
+    "baseColor": "#fbfbf6",
+    "metalness": 0,
+    "roughness": 0.15,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#fff8ec",
+    "emissiveIntensity": 4,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "automotive LED lamp construction; generic PBR values",
+    "confidence": 0.5
+   },
+   "lamp": {
+    "function": "low_beam",
+    "off_base_color": "#7d8288",
+    "on_emissive": "#fff8ec",
+    "on_intensity": 4
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-lamp-turn",
+   "name": "LED emitter - turn signal (amber)",
+   "material_class": "light",
+   "category": "light",
+   "pbr": {
+    "baseColor": "#ffb347",
+    "metalness": 0,
+    "roughness": 0.3,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#ff9a1f",
+    "emissiveIntensity": 1.6,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "automotive LED lamp construction; generic PBR values",
+    "confidence": 0.5
+   },
+   "lamp": {
+    "function": "turn",
+    "off_base_color": "#8a5a22",
+    "on_emissive": "#ff9a1f",
+    "on_intensity": 1.6
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-lamp-fog",
+   "name": "LED emitter - auxiliary/fog (white)",
+   "material_class": "light",
+   "category": "light",
+   "pbr": {
+    "baseColor": "#f4f6f8",
+    "metalness": 0,
+    "roughness": 0.25,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#ffffff",
+    "emissiveIntensity": 2.5,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "automotive LED lamp construction; generic PBR values",
+    "confidence": 0.5
+   },
+   "lamp": {
+    "function": "fog",
+    "off_base_color": "#7d8288",
+    "on_emissive": "#ffffff",
+    "on_intensity": 2.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-lamp-tail",
+   "name": "LED emitter - tail/position (red)",
+   "material_class": "light",
+   "category": "light",
+   "pbr": {
+    "baseColor": "#d0161b",
+    "metalness": 0,
+    "roughness": 0.3,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#ff1a1a",
+    "emissiveIntensity": 1.2,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "automotive LED lamp construction; generic PBR values",
+    "confidence": 0.5
+   },
+   "lamp": {
+    "function": "tail",
+    "off_base_color": "#4a0b0d",
+    "on_emissive": "#ff1a1a",
+    "on_intensity": 1.2
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-lamp-brake",
+   "name": "LED emitter - brake (red)",
+   "material_class": "light",
+   "category": "light",
+   "pbr": {
+    "baseColor": "#e0161b",
+    "metalness": 0,
+    "roughness": 0.3,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#ff2a2a",
+    "emissiveIntensity": 2.2,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "automotive LED lamp construction; generic PBR values",
+    "confidence": 0.5
+   },
+   "lamp": {
+    "function": "brake",
+    "off_base_color": "#4a0b0d",
+    "on_emissive": "#ff2a2a",
+    "on_intensity": 2.2
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-lamp-reverse",
+   "name": "LED emitter - reverse (white)",
+   "material_class": "light",
+   "category": "light",
+   "pbr": {
+    "baseColor": "#f4f6f8",
+    "metalness": 0,
+    "roughness": 0.25,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#ffffff",
+    "emissiveIntensity": 2.5,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "automotive LED lamp construction; generic PBR values",
+    "confidence": 0.5
+   },
+   "lamp": {
+    "function": "reverse",
+    "off_base_color": "#7d8288",
+    "on_emissive": "#ffffff",
+    "on_intensity": 2.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-lamp-reflector",
+   "name": "Lamp reflector (vacuum-metallised)",
+   "material_class": "light",
+   "category": "metal_finish",
+   "pbr": {
+    "baseColor": "#e9ecef",
+    "metalness": 1,
+    "roughness": 0.08,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "automotive LED lamp construction; generic PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-lamp-bezel",
+   "name": "Lamp bezel (dark chrome)",
+   "material_class": "plastic_composite",
+   "category": "trim",
+   "pbr": {
+    "baseColor": "#2a2d31",
+    "metalness": 0.9,
+    "roughness": 0.25,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "automotive LED lamp construction; generic PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-lamp-lens-clear",
+   "name": "Lamp outer lens (clear polycarbonate)",
+   "material_class": "plastic_composite",
+   "category": "glass",
+   "pbr": {
+    "baseColor": "#ffffff",
+    "metalness": 0,
+    "roughness": 0.02,
+    "clearcoat": 1,
+    "clearcoatRoughness": 0.01,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.49,
+    "thickness": 2,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 0.16,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "automotive LED lamp construction; generic PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null,
+   "notes": "Thin outer cover rendered as clear-coated transparent plastic (no transmission pass) so lamp internals stay readable."
+  },
+  {
+   "id": "mat-lamp-lens-red",
+   "name": "Lamp outer lens (red tinted)",
+   "material_class": "plastic_composite",
+   "category": "glass",
+   "pbr": {
+    "baseColor": "#b3121a",
+    "metalness": 0,
+    "roughness": 0.03,
+    "clearcoat": 1,
+    "clearcoatRoughness": 0.02,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.49,
+    "thickness": 2,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 0.5,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "automotive LED lamp construction; generic PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null,
+   "notes": "Thin outer cover rendered as clear-coated transparent plastic (no transmission pass) so lamp internals stay readable."
+  },
+  {
+   "id": "mat-lamp-lens-smoked",
+   "name": "Lamp outer lens (smoked)",
+   "material_class": "plastic_composite",
+   "category": "glass",
+   "pbr": {
+    "baseColor": "#2b2f34",
+    "metalness": 0,
+    "roughness": 0.03,
+    "clearcoat": 1,
+    "clearcoatRoughness": 0.02,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.49,
+    "thickness": 2,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 0.45,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "automotive LED lamp construction; generic PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null,
+   "notes": "Thin outer cover rendered as clear-coated transparent plastic (no transmission pass) so lamp internals stay readable."
+  },
+  {
+   "id": "mat-floor-mat",
+   "name": "All-weather floor mat",
+   "material_class": "rubber",
+   "category": "rubber",
+   "pbr": {
+    "baseColor": "#1a1b1c",
+    "metalness": 0,
+    "roughness": 0.85,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "rubber_grain",
+    "scale_mm": 4,
+    "normalStrength": 1,
+    "tile_mm": [
+     48,
+     48
+    ],
+    "params": {
+     "rib_mm": 6
+    },
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-floor-mat_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-floor-mat_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-floor-mat_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      2.0833333333333335,
+      2.0833333333333335
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.0123,
+       0.0131,
+       0.0139
+      ],
+      "roughness": 0.9233,
+      "metalness": 0
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "generic",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-leather-ocean",
+   "name": "Vegan leather (Ocean Coast white #D3D8D9)",
+   "material_class": "fabric",
+   "category": "leather",
+   "pbr": {
+    "baseColor": "#d3d8d9",
+    "metalness": 0,
+    "roughness": 0.55,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0.3,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "leather_grain",
+    "scale_mm": 1.2,
+    "normalStrength": 0.9,
+    "tile_mm": [
+     40,
+     40
+    ],
+    "variants": [
+     {
+      "id": "perforated",
+      "match": "__pill",
+      "kind": "leather_perforated",
+      "tile_mm": [
+       28,
+       28
+      ],
+      "normalStrength": 1
+     }
+    ],
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-leather-ocean_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-leather-ocean_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-leather-ocean_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      2.5,
+      2.5
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.794,
+       0.837,
+       0.8458
+      ],
+      "roughness": 0.6058,
+      "metalness": 0
+     },
+     "variants": {
+      "perforated": {
+       "basecolor": "../../../models/rivian-r1t/build/textures/mat-leather-ocean~perforated_basecolor.png",
+       "normal": "../../../models/rivian-r1t/build/textures/mat-leather-ocean~perforated_normal.png",
+       "orm": "../../../models/rivian-r1t/build/textures/mat-leather-ocean~perforated_orm.png",
+       "repeat": [
+        3.5714285714285716,
+        3.5714285714285716
+       ]
+      }
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "ingest/reference-brief.md (sources/photos/*)",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-seat-stripe",
+   "name": "Seat centre stripe (suede-like)",
+   "material_class": "fabric",
+   "category": "fabric",
+   "pbr": {
+    "baseColor": "#1c1c1f",
+    "metalness": 0,
+    "roughness": 0.95,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0.6,
+    "sheenColor": "#3a3a3a",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "weave",
+    "scale_mm": 1.5,
+    "normalStrength": 1,
+    "tile_mm": [
+     16,
+     16
+    ],
+    "params": {
+     "style": "twill"
+    },
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-seat-stripe_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-seat-stripe_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-seat-stripe_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      6.25,
+      6.25
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.0155,
+       0.0155,
+       0.0183
+      ],
+      "roughness": 1,
+      "metalness": 0
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "ingest/reference-brief.md (sources/photos/*)",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-dash-topper",
+   "name": "Dash topper / door top roll (soft-touch)",
+   "material_class": "plastic_composite",
+   "category": "leather",
+   "pbr": {
+    "baseColor": "#1e1f22",
+    "metalness": 0,
+    "roughness": 0.7,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "leather_grain",
+    "scale_mm": 1.2,
+    "normalStrength": 0.8,
+    "tile_mm": [
+     40,
+     40
+    ],
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-dash-topper_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-dash-topper_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-dash-topper_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      2.5,
+      2.5
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.0158,
+       0.0167,
+       0.0195
+      ],
+      "roughness": 0.771,
+      "metalness": 0
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "ingest/reference-brief.md (sources/photos/*)",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-dash-lower",
+   "name": "Lower dash / door lower (grained)",
+   "material_class": "plastic_composite",
+   "category": "plastic",
+   "pbr": {
+    "baseColor": "#18191b",
+    "metalness": 0,
+    "roughness": 0.8,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "textured_plastic",
+    "scale_mm": 1.2,
+    "normalStrength": 1,
+    "tile_mm": [
+     24,
+     24
+    ],
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-dash-lower_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-dash-lower_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-dash-lower_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      4.166666666666667,
+      4.166666666666667
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.0107,
+       0.0114,
+       0.0129
+      ],
+      "roughness": 0.827,
+      "metalness": 0
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "ingest/reference-brief.md (sources/photos/*)",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-wood-ash-light",
+   "name": "Grey-washed ash (light option #8E969C)",
+   "material_class": "wood",
+   "category": "trim",
+   "pbr": {
+    "baseColor": "#8e969c",
+    "metalness": 0,
+    "roughness": 0.6,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "wood_open_pore",
+    "scale_mm": 6,
+    "normalStrength": 1,
+    "tile_mm": [
+     480,
+     240
+    ],
+    "params": {
+     "species": "ash"
+    },
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-wood-ash-light_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-wood-ash-light_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-wood-ash-light_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      0.20833333333333334,
+      0.4166666666666667
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.3877,
+       0.4338,
+       0.4654
+      ],
+      "roughness": 0.7088,
+      "metalness": 0
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "ingest/reference-brief.md (sources/photos/*)",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-trim-dark-bronze",
+   "name": "Dark bronze satin trim (#4A4540)",
+   "material_class": "aluminum_sheet",
+   "category": "trim",
+   "pbr": {
+    "baseColor": "#4a4540",
+    "metalness": 0.9,
+    "roughness": 0.35,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "brushed",
+    "scale_mm": 1,
+    "normalStrength": 0.5,
+    "tile_mm": [
+     60,
+     60
+    ],
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-trim-dark-bronze_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-trim-dark-bronze_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-trim-dark-bronze_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      1.6666666666666667,
+      1.6666666666666667
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.0796,
+       0.0692,
+       0.0596
+      ],
+      "roughness": 0.3804,
+      "metalness": 0.9
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "ingest/reference-brief.md (sources/photos/*)",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-speaker-grille",
+   "name": "Speaker grille (micro-perforated metal)",
+   "material_class": "aluminum_sheet",
+   "category": "trim",
+   "pbr": {
+    "baseColor": "#2a2b2d",
+    "metalness": 0.7,
+    "roughness": 0.6,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "speaker_perf",
+    "scale_mm": 2,
+    "normalStrength": 1,
+    "tile_mm": [
+     25.6,
+     24.941
+    ],
+    "params": {
+     "cols": 16,
+     "rows": 18,
+     "hole_mm": 0.95
+    },
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-speaker-grille_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-speaker-grille_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-speaker-grille_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      3.90625,
+      4.0094623311014
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.0384,
+       0.0401,
+       0.0435
+      ],
+      "roughness": 0.6459,
+      "metalness": 0.9847
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "ingest/reference-brief.md (sources/photos/*)",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-grille-black",
+   "name": "Grille mesh (satin black plastic)",
+   "material_class": "plastic_composite",
+   "category": "trim",
+   "pbr": {
+    "baseColor": "#141516",
+    "metalness": 0,
+    "roughness": 0.45,
+    "clearcoat": 0.3,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "reference photos",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-grille-backing",
+   "name": "Grille backing (matte black)",
+   "material_class": "plastic_composite",
+   "category": "plastic",
+   "pbr": {
+    "baseColor": "#050505",
+    "metalness": 0,
+    "roughness": 0.95,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "reference photos",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-wheel-black-gloss",
+   "name": "Wheel gloss black",
+   "material_class": "aluminum_casting",
+   "category": "metal_finish",
+   "pbr": {
+    "baseColor": "#121314",
+    "metalness": 0.6,
+    "roughness": 0.2,
+    "clearcoat": 1,
+    "clearcoatRoughness": 0.05,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "reference photos",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-wheel-bronze",
+   "name": "Wheel satin bronze",
+   "material_class": "aluminum_casting",
+   "category": "metal_finish",
+   "pbr": {
+    "baseColor": "#6b5a45",
+    "metalness": 0.9,
+    "roughness": 0.35,
+    "clearcoat": 0.6,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "reference photos",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-panel-matte-black",
+   "name": "Matte black panel finish (wrap/paint)",
+   "material_class": "plastic_composite",
+   "category": "body",
+   "pbr": {
+    "baseColor": "#141516",
+    "metalness": 0,
+    "roughness": 0.85,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#FFFF01"
+  },
+  {
+   "id": "mat-seat-insert",
+   "name": "Seat insert (perforated, pill-quilted vegan leather)",
+   "material_class": "fabric",
+   "category": "leather",
+   "pbr": {
+    "baseColor": "#232327",
+    "metalness": 0,
+    "roughness": 0.55,
+    "clearcoat": 0,
+    "clearcoatRoughness": 0.1,
+    "sheen": 0.3,
+    "sheenColor": "#4a4a4a",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "procedural",
+    "kind": "quilt_stitch",
+    "scale_mm": 120,
+    "normalStrength": 0.55,
+    "tile_mm": [
+     120,
+     120
+    ],
+    "params": {
+     "pattern": "pill",
+     "cells_u": 2,
+     "cells_v": 4,
+     "puff_mm": 1.8,
+     "perforated": true,
+     "perf_pitch_mm": 4,
+     "perf_mm": 1
+    },
+    "files": {
+     "basecolor": "../../../models/rivian-r1t/build/textures/mat-seat-insert_basecolor.png",
+     "normal": "../../../models/rivian-r1t/build/textures/mat-seat-insert_normal.png",
+     "orm": "../../../models/rivian-r1t/build/textures/mat-seat-insert_orm.png",
+     "uv_unit_mm": 100,
+     "repeat": [
+      0.8333333333333334,
+      0.8333333333333334
+     ],
+     "gltf_factors": {
+      "baseColor": [
+       0.0218,
+       0.0218,
+       0.0263
+      ],
+      "roughness": 0.6138,
+      "metalness": 0
+     }
+    }
+   },
+   "provenance": {
+    "geometry": "photo_measured",
+    "source_ref": "ingest/reference-brief.md (sources/photos/*)",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": null
+  },
+  {
+   "id": "mat-dome-lens",
+   "name": "Overhead SOS button / dome lens",
+   "material_class": "plastic_composite",
+   "category": "plastic",
+   "pbr": {
+    "baseColor": "#b0b4b8",
+    "metalness": 0,
+    "roughness": 0.12,
+    "clearcoat": 1,
+    "clearcoatRoughness": 0.03,
+    "sheen": 0,
+    "sheenColor": "#ffffff",
+    "sheenRoughness": 0.5,
+    "transmission": 0,
+    "ior": 1.5,
+    "thickness": 0,
+    "iridescence": 0,
+    "iridescenceIOR": 1.3,
+    "emissive": "#000000",
+    "emissiveIntensity": 0,
+    "opacity": 1,
+    "side": "front"
+   },
+   "texture": {
+    "type": "none"
+   },
+   "provenance": {
+    "geometry": "estimated",
+    "source_ref": "visual reference; generic automotive PBR values",
+    "confidence": 0.5
+   },
+   "structural_overlay_color": "#FFFF01"
+  },
+  {
+   "id": "mat-lamp-grille-glow",
+   "name": "mat-lamp-grille-glow",
+   "material_class": "light",
+   "category": "light",
+   "pbr": {
+    "baseColor": "#e8ecf2",
+    "metalness": 0,
+    "roughness": 0.3,
+    "emissive": "#f4f7ff",
+    "emissiveIntensity": 2.6
+   },
+   "lamp": {
+    "function": "grille_glow",
+    "off_base_color": "#2a2c2e",
+    "on_emissive": "#f4f7ff",
+    "on_intensity": 2.6
+   }
+  }
+ ],
+ "lamp_functions": {
+  "drl": "Daytime running lights",
+  "low_beam": "Headlamps (low beam)",
+  "turn": "Turn signals",
+  "fog": "Auxiliary / fog lamps",
+  "tail": "Tail / position lamps",
+  "brake": "Brake lamps",
+  "reverse": "Reverse lamps",
+  "grille_glow": "Kidney grille glow"
+ }
+}

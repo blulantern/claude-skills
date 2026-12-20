@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Model Manager</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/manager.css">
+  <link rel="stylesheet" href="css/outline-loader.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/node_modules/three/build/three.module.js",
+      "three/addons/": "/node_modules/three/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="js/manager.js"></script>
+</head>
+<body>
+  <header class="top">
+    <h1>Model manager <span id="app-version" class="muted app-version"></span></h1>
+    <div class="top-actions">
+      <button class="btn secondary small" id="refresh">Refresh</button>
+      <button class="btn secondary small" data-global="list" data-tool hidden>CLI list</button>
+      <button class="btn secondary small" data-global="doctor" data-tool hidden>Doctor</button>
+      <button class="btn small" id="new-btn" data-tool hidden>New model</button>
+    </div>
+  </header>
+  <div class="layout">
+    <section class="models" aria-label="Models">
+      <div id="cards" class="cards"></div>
+      <p id="empty" class="muted" hidden>No models in the registry yet.</p>
+    </section>
+    <section id="detail" class="detail" aria-label="Model detail" hidden></section>
+  </div>
+
+  <dialog id="new-dialog">
+    <form id="new-form" method="dialog">
+      <h2>New model</h2>
+      <div class="grid2">
+        <label>Make <input name="make" required placeholder="Ford" autocomplete="off"></label>
+        <label>Model <input name="model" required placeholder="F-150" autocomplete="off"></label>
+        <label>Year <input name="year" type="number" min="1900" max="2100" placeholder="2025"></label>
+        <label>Body style
+          <select name="body">
+            <option>pickup</option><option>suv</option><option>sedan</option><option>hatch</option>
+            <option>coupe</option><option>wagon</option><option>van</option>
+          </select>
+        </label>
+        <label>Duplicate from <select name="from"><option value="">(template)</option></select></label>
+        <label>Id <input name="id" readonly tabindex="-1" class="mono"></label>
+      </div>
+      <label>Source files <input name="files" type="file" multiple></label>
+      <p class="muted small">Runs <code>cli.mjs new</code>, then uploads files into <code>models/&lt;id&gt;/sources/</code>.</p>
+      <div class="dialog-actions">
+        <button class="btn secondary" value="cancel" formnovalidate>Cancel</button>
+        <button class="btn" value="create" id="create-btn">Create</button>
+      </div>
+      <pre class="log" id="new-log" hidden></pre>
+    </form>
+  </dialog>
+</body>
+</html>

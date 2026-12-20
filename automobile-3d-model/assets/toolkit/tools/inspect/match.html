@@ -1,0 +1,79 @@
+<!doctype html><html><head><style>html,body{margin:0;background:transparent}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head><body>
+<script type="module">
+// Camera-matched renders for photo comparison (tools/inspect/match.mjs). The GLB is loaded once; window.__shot(cam)
+// renders one camera given as an OpenCV pose: R (3x3 rows, world->camera), t (metres), fx/fy/cx/cy (pixels), in the
+// glTF world frame. Paint is applied to PAINT_BODY / PAINT_CALIPER so colours compare with the reference photo.
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+const q = new URLSearchParams(location.search);
+const [W, H] = (q.get('size') || '1920x1080').split('x').map(Number);
+const r = new THREE.WebGLRenderer({ antialias: q.get('mode') !== 'id', preserveDrawingBuffer: true, alpha: true });
+r.setSize(W, H); r.setClearColor(0x000000, 0); document.body.appendChild(r.domElement);
+r.toneMapping = THREE.ACESFilmicToneMapping;
+const scene = new THREE.Scene();
+scene.environment = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), 0.02).texture;
+const sun = new THREE.DirectionalLight('#fff', 1.0); sun.position.set(3, 6, 4); scene.add(sun);
+const g = await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(q.get('f'));
+scene.add(g.scene);
+const paint = q.get('paint') || '#f2f2ef';
+const hide = (q.get('hide') || '').split(',').filter(Boolean);
+// mode=id: every mesh drawn flat in a colour that encodes its part (index into ?ids=, 1-based, as 24-bit RGB) for
+// per-part masks (models/<id>/gen/part_scores.py). Part = mesh name before '__' (builders name sub-meshes <part>__<x>).
+const idMode = q.get('mode') === 'id';
+// mode=normal: world-space normal encoded n*0.5+0.5 (glTF frame); mode=depth: view-space distance packed into RGBA (mm, 24 bit)
+const geoMode = q.get('mode') === 'normal' || q.get('mode') === 'depth';
+if (geoMode) {
+  r.toneMapping = THREE.NoToneMapping; r.outputColorSpace = THREE.LinearSRGBColorSpace; scene.environment = null;
+  const vs = `varying vec3 vN; varying vec3 vV; void main(){ vec4 w = modelMatrix*vec4(position,1.0); vN = normalize(mat3(modelMatrix)*normal); vec4 v = viewMatrix*w; vV = v.xyz; gl_Position = projectionMatrix*v; }`;
+  const fsN = `varying vec3 vN; varying vec3 vV; void main(){ vec3 n = normalize(vN); if(!gl_FrontFacing) n = -n; gl_FragColor = vec4(n*0.5+0.5, 1.0); }`;
+  const fsD = `varying vec3 vN; varying vec3 vV; void main(){ float d = length(vV)*1000.0; float a = floor(d/65536.0); float b = floor((d - a*65536.0)/256.0); float c = floor(d - a*65536.0 - b*256.0); gl_FragColor = vec4(a/255.0, b/255.0, c/255.0, 1.0); }`;
+  const gm = new THREE.ShaderMaterial({ vertexShader: vs, fragmentShader: q.get('mode') === 'normal' ? fsN : fsD, side: THREE.DoubleSide });
+  g.scene.traverse((o) => { if (o.isMesh) { o.material = gm; if (hide.some((h) => o.name.includes(h))) o.visible = false; } });
+}
+const partIds = idMode ? (await (await fetch(q.get('ids'))).json()) : [];
+const idx = new Map(partIds.map((p, i) => [p, i + 1]));
+if (idMode) { r.toneMapping = THREE.NoToneMapping; r.outputColorSpace = THREE.LinearSRGBColorSpace; scene.environment = null; }
+if (!geoMode) g.scene.traverse((o) => {
+  if (idMode && o.isMesh) {
+    let n = o, k = 0;
+    while (n && !k) { k = idx.get(n.name.split('__')[0]) || 0; n = n.parent; }
+    const c = new THREE.Color(); c.setRGB(((k >> 16) & 255) / 255, ((k >> 8) & 255) / 255, (k & 255) / 255, THREE.LinearSRGBColorSpace);
+    o.material = new THREE.MeshBasicMaterial({ color: c, side: THREE.DoubleSide, transparent: false });
+    o.visible = !(o.userData?.category === 'accessory') && !hide.some((h) => o.name.includes(h));
+    return;
+  }
+  if (o.userData?.category === 'accessory') o.visible = false;
+  if (hide.some((h) => o.name.includes(h))) o.visible = false;
+  if (!o.isMesh) return;
+  for (const m of [].concat(o.material)) {
+    if (m?.name === 'PAINT_BODY') { m.color = new THREE.Color(paint); m.metalness = 0; m.roughness = 0.3; }
+    if (m?.name === 'PAINT_CALIPER') m.color = new THREE.Color('#c4161c');
+  }
+});
+const cam = new THREE.PerspectiveCamera(30, W / H, 0.05, 200);
+window.__shot = (c) => {
+  // OpenCV: x_cam = R X + t, camera looks +z, y down. three camera looks -z, y up -> flip y,z.
+  const R = c.R, t = c.t;
+  const Rt = new THREE.Matrix3().set(R[0][0], R[1][0], R[2][0], R[0][1], R[1][1], R[2][1], R[0][2], R[1][2], R[2][2]); // R^T
+  const C = new THREE.Vector3(-t[0], -t[1], -t[2]).applyMatrix3(Rt);
+  const m = new THREE.Matrix4().set(
+    R[0][0], -R[1][0], -R[2][0], C.x,
+    R[0][1], -R[1][1], -R[2][1], C.y,
+    R[0][2], -R[1][2], -R[2][2], C.z,
+    0, 0, 0, 1);
+  cam.matrixAutoUpdate = false; cam.matrixWorld.copy(m); cam.matrixWorldInverse.copy(m).invert();
+  // clip planes follow the camera distance (a near-orthographic plan camera can sit kilometres away); depth precision is kept by
+  // a near plane at distance - 10 m
+  const dist = Math.hypot(t[0], t[1], t[2]); const n = Math.max(0.05, dist - 10), f = Math.max(200, dist + 10);
+  // off-axis projection from the intrinsics (principal point may be off-centre)
+  const l = -c.cx * n / c.fx, rr = (W - c.cx) * n / c.fx, top = c.cy * n / c.fy, b = -(H - c.cy) * n / c.fy;
+  cam.projectionMatrix.makePerspective(l, rr, top, b, n, f);
+  cam.projectionMatrixInverse.copy(cam.projectionMatrix).invert();
+  r.render(scene, cam);
+  return true;
+};
+window.__ready = true;
+</script></body></html>

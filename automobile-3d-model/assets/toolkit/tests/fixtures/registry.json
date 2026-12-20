@@ -1,0 +1,20 @@
+{
+  "models": [
+    {
+      "id": "test-vehicle",
+      "name": "Test Vehicle (fixture)",
+      "status": "complete",
+      "spec": "test-vehicle/spec.json",
+      "glb": "test-vehicle/build/test-vehicle.glb",
+      "thumbnail": "test-vehicle/reports/screenshots/front-3q.png",
+      "gates": {
+        "0": true,
+        "1": true,
+        "A": true
+      },
+      "tri_count": 25828,
+      "updated": "2026-01-01T00:00:00.000Z",
+      "spec_hash": "fixture"
+    }
+  ]
+}

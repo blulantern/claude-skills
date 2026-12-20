@@ -1,0 +1,2160 @@
+{
+  "schema_version": "1.0.0",
+  "vehicle": {
+    "id": "test-vehicle",
+    "make": "Test",
+    "model": "Vehicle",
+    "year": 2026,
+    "trim": "fixture",
+    "body_style": "pickup",
+    "doors": 2,
+    "seats": 4,
+    "drive": "AWD",
+    "handedness": "LHD"
+  },
+  "units": "mm",
+  "coordinate_system": "x_fwd_y_up_z_left_origin_front_axle_ground",
+  "dimensions": {
+    "overall_length": {
+      "value": 5620,
+      "unit": "mm",
+      "provenance": "estimated",
+      "confidence": 0.5
+    },
+    "overall_width_excl_mirrors": {
+      "value": 1960,
+      "unit": "mm",
+      "provenance": "estimated",
+      "confidence": 0.5
+    },
+    "overall_height": {
+      "value": 1900,
+      "unit": "mm",
+      "provenance": "estimated",
+      "confidence": 0.5
+    },
+    "wheelbase": {
+      "value": 3450,
+      "unit": "mm",
+      "provenance": "public_spec",
+      "confidence": 0.9
+    },
+    "track_front": {
+      "value": 1740,
+      "unit": "mm",
+      "provenance": "estimated",
+      "confidence": 0.5
+    },
+    "track_rear": {
+      "value": 1740,
+      "unit": "mm",
+      "provenance": "estimated",
+      "confidence": 0.5
+    },
+    "tire_outer_diameter": {
+      "value": 892,
+      "unit": "mm",
+      "provenance": "source_file",
+      "confidence": 0.7
+    }
+  },
+  "assumptions": [
+    {
+      "id": "A1",
+      "text": "Synthetic fixture for viewer tests",
+      "reason": "tests"
+    }
+  ],
+  "assemblies": [
+    {
+      "id": "frame",
+      "name": "Frame / chassis"
+    },
+    {
+      "id": "body_in_white",
+      "name": "Body in white"
+    },
+    {
+      "id": "interior",
+      "name": "Interior"
+    },
+    {
+      "id": "closures",
+      "name": "Closures"
+    },
+    {
+      "id": "exterior_body",
+      "name": "Exterior body"
+    },
+    {
+      "id": "exterior_trim",
+      "name": "Exterior trim"
+    },
+    {
+      "id": "glass_and_lighting",
+      "name": "Glass & lighting"
+    },
+    {
+      "id": "wheels_tires",
+      "name": "Wheels & tyres"
+    }
+  ],
+  "parts": [
+    {
+      "id": "frame-rail-left",
+      "name": "frame rail left",
+      "assembly": "frame",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-press-hardened-steel",
+      "material_class": "press_hardened_steel",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "structural": {
+        "gauge_mm": 2.5
+      }
+    },
+    {
+      "id": "frame-rail-right",
+      "name": "frame rail right",
+      "assembly": "frame",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-press-hardened-steel",
+      "material_class": "press_hardened_steel",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "structural": {
+        "gauge_mm": 2.5
+      }
+    },
+    {
+      "id": "battery-pack",
+      "name": "battery pack",
+      "assembly": "frame",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-battery-enclosure",
+      "material_class": "battery",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "crossmember-front",
+      "name": "crossmember front",
+      "assembly": "frame",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-aluminum-casting",
+      "material_class": "aluminum_casting",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "brake-rotor-front-left",
+      "name": "brake rotor front left",
+      "assembly": "frame",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-brake-rotor",
+      "material_class": "cast_iron",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "catalog": {
+        "refs": [
+          {
+            "part_number": "000-421-56-12",
+            "name": "Brake Disc",
+            "category": "Front Wheel Brake",
+            "slug": "brakes--front-wheel-brake",
+            "diagram": 1
+          }
+        ],
+        "note": ""
+      },
+      "material_note": "Grey cast iron, ventilated"
+    },
+    {
+      "id": "caliper-front-left",
+      "name": "caliper front left",
+      "assembly": "frame",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": true,
+      "paint_zone": "caliper",
+      "material": "PAINT_CALIPER",
+      "material_class": "aluminum_casting",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "catalog": {
+        "refs": [
+          {
+            "part_number": "190-421-12-00",
+            "name": "Fixed Caliper",
+            "category": "Front Wheel Brake",
+            "slug": "brakes--front-wheel-brake",
+            "diagram": 1
+          }
+        ],
+        "note": ""
+      },
+      "material_note": "Cast aluminium, painted"
+    },
+    {
+      "id": "brake-rotor-front-right",
+      "name": "brake rotor front right",
+      "assembly": "frame",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-brake-rotor",
+      "material_class": "cast_iron",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "caliper-front-right",
+      "name": "caliper front right",
+      "assembly": "frame",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": true,
+      "paint_zone": "caliper",
+      "material": "PAINT_CALIPER",
+      "material_class": "aluminum_casting",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "catalog": {
+        "refs": [
+          {
+            "part_number": "190-421-13-00",
+            "name": "Fixed Caliper",
+            "category": "Front Wheel Brake",
+            "slug": "brakes--front-wheel-brake",
+            "diagram": 1
+          }
+        ],
+        "note": ""
+      },
+      "material_note": "Cast aluminium, painted"
+    },
+    {
+      "id": "brake-rotor-rear-left",
+      "name": "brake rotor rear left",
+      "assembly": "frame",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-brake-rotor",
+      "material_class": "cast_iron",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "caliper-rear-left",
+      "name": "caliper rear left",
+      "assembly": "frame",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": true,
+      "paint_zone": "caliper",
+      "material": "PAINT_CALIPER",
+      "material_class": "aluminum_casting",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "brake-rotor-rear-right",
+      "name": "brake rotor rear right",
+      "assembly": "frame",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-brake-rotor",
+      "material_class": "cast_iron",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "caliper-rear-right",
+      "name": "caliper rear right",
+      "assembly": "frame",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": true,
+      "paint_zone": "caliper",
+      "material": "PAINT_CALIPER",
+      "material_class": "aluminum_casting",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "floor-pan",
+      "name": "floor pan",
+      "assembly": "body_in_white",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-ahss",
+      "material_class": "ahss",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "pillar-a-left",
+      "name": "pillar a left",
+      "assembly": "body_in_white",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-uhss",
+      "material_class": "uhss",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "pillar-b-left",
+      "name": "pillar b left",
+      "assembly": "body_in_white",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-press-hardened-steel",
+      "material_class": "press_hardened_steel",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "roof-rail-left",
+      "name": "roof rail left",
+      "assembly": "body_in_white",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-uhss",
+      "material_class": "uhss",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "rocker-left",
+      "name": "rocker left",
+      "assembly": "body_in_white",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-aluminum-sheet",
+      "material_class": "aluminum_sheet",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "pillar-a-right",
+      "name": "pillar a right",
+      "assembly": "body_in_white",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-uhss",
+      "material_class": "uhss",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "pillar-b-right",
+      "name": "pillar b right",
+      "assembly": "body_in_white",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-press-hardened-steel",
+      "material_class": "press_hardened_steel",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "roof-rail-right",
+      "name": "roof rail right",
+      "assembly": "body_in_white",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-uhss",
+      "material_class": "uhss",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "rocker-right",
+      "name": "rocker right",
+      "assembly": "body_in_white",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-aluminum-sheet",
+      "material_class": "aluminum_sheet",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "shock-tower-front",
+      "name": "shock tower front",
+      "assembly": "body_in_white",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-aluminum-casting",
+      "material_class": "aluminum_casting",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "seat-front-left",
+      "name": "seat front left",
+      "assembly": "interior",
+      "parent": null,
+      "children": [],
+      "category": "seat",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-leather-black",
+      "material_class": "fabric",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "seat-front-right",
+      "name": "seat front right",
+      "assembly": "interior",
+      "parent": null,
+      "children": [],
+      "category": "seat",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-leather-black",
+      "material_class": "fabric",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "seat-rear-bench",
+      "name": "seat rear bench",
+      "assembly": "interior",
+      "parent": null,
+      "children": [],
+      "category": "seat",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-leather-black",
+      "material_class": "fabric",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "dash",
+      "name": "dash",
+      "assembly": "interior",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-plastic-textured-black",
+      "material_class": "plastic_composite",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "dash-trim",
+      "name": "dash trim",
+      "assembly": "interior",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-wood-open-pore",
+      "material_class": "wood",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "steering-wheel",
+      "name": "steering wheel",
+      "assembly": "interior",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-plastic-textured-black",
+      "material_class": "plastic_composite",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "display-center",
+      "name": "display center",
+      "assembly": "interior",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-display",
+      "material_class": "display",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.3
+      },
+      "confidence": 0.3
+    },
+    {
+      "id": "door-front-left",
+      "name": "door front left",
+      "assembly": "closures",
+      "parent": null,
+      "children": [],
+      "category": "closure",
+      "paintable": true,
+      "paint_zone": "body",
+      "material": "PAINT_BODY",
+      "material_class": "paint",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "articulation": {
+        "type": "hinge",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "limits_deg": [
+          0,
+          68
+        ]
+      },
+      "catalog": {
+        "refs": [
+          {
+            "part_number": "290-720-10-05",
+            "name": "Door Shell",
+            "category": "Front Door",
+            "slug": "body--front-door",
+            "diagram": 1
+          },
+          {
+            "part_number": "290-720-12-00",
+            "name": "Door Seal",
+            "category": "Front Door",
+            "slug": "body--front-door",
+            "diagram": 1
+          }
+        ],
+        "note": ""
+      }
+    },
+    {
+      "id": "door-front-left-glass",
+      "name": "door front left glass",
+      "assembly": "closures",
+      "parent": "door-front-left",
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-glass-clear",
+      "material_class": "glass",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "door-front-right",
+      "name": "door front right",
+      "assembly": "closures",
+      "parent": null,
+      "children": [],
+      "category": "closure",
+      "paintable": true,
+      "paint_zone": "body",
+      "material": "PAINT_BODY",
+      "material_class": "paint",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "articulation": {
+        "type": "hinge",
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "limits_deg": [
+          0,
+          68
+        ]
+      }
+    },
+    {
+      "id": "door-front-right-glass",
+      "name": "door front right glass",
+      "assembly": "closures",
+      "parent": "door-front-right",
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-glass-clear",
+      "material_class": "glass",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "hood",
+      "name": "hood",
+      "assembly": "closures",
+      "parent": null,
+      "children": [],
+      "category": "closure",
+      "paintable": true,
+      "paint_zone": "body",
+      "material": "PAINT_BODY",
+      "material_class": "paint",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "articulation": {
+        "type": "hinge",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits_deg": [
+          0,
+          55
+        ]
+      },
+      "catalog": {
+        "refs": [
+          {
+            "part_number": "290-880-01-57",
+            "name": "Hood",
+            "category": "Hood",
+            "slug": "body--hood",
+            "diagram": 1
+          }
+        ],
+        "note": ""
+      },
+      "dimensions_mm": {
+        "length": 1670,
+        "width": 1900,
+        "height": 50
+      },
+      "material_note": "Aluminium sheet, painted"
+    },
+    {
+      "id": "tailgate",
+      "name": "tailgate",
+      "assembly": "closures",
+      "parent": null,
+      "children": [],
+      "category": "closure",
+      "paintable": true,
+      "paint_zone": "body",
+      "material": "PAINT_BODY",
+      "material_class": "paint",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "articulation": {
+        "type": "hinge",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits_deg": [
+          0,
+          90
+        ]
+      }
+    },
+    {
+      "id": "light-bar-rear",
+      "name": "light bar rear",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-tail",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "tail",
+        "side": "center"
+      }
+    },
+    {
+      "id": "light-bar-rear-brake",
+      "name": "light bar rear brake",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-brake",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "brake",
+        "side": "center"
+      }
+    },
+    {
+      "id": "taillamp-lens",
+      "name": "taillamp lens",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-lens-red",
+      "material_class": "plastic_composite",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "tonneau-cover",
+      "name": "tonneau cover",
+      "assembly": "closures",
+      "parent": null,
+      "children": [],
+      "category": "closure",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-plastic-textured-black",
+      "material_class": "plastic_composite",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "articulation": {
+        "type": "slide",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "limits_mm": [
+          0,
+          1350
+        ]
+      }
+    },
+    {
+      "id": "body-lower",
+      "name": "body lower",
+      "assembly": "exterior_body",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": true,
+      "paint_zone": "body",
+      "material": "PAINT_BODY",
+      "material_class": "paint",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "cab",
+      "name": "cab",
+      "assembly": "exterior_body",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": true,
+      "paint_zone": "body",
+      "material": "PAINT_BODY",
+      "material_class": "paint",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "bed-side-left",
+      "name": "bed side left",
+      "assembly": "exterior_body",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": true,
+      "paint_zone": "body",
+      "material": "PAINT_BODY",
+      "material_class": "paint",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "bed-side-right",
+      "name": "bed side right",
+      "assembly": "exterior_body",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": true,
+      "paint_zone": "body",
+      "material": "PAINT_BODY",
+      "material_class": "paint",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "mirror-cap-left",
+      "name": "mirror cap left",
+      "assembly": "exterior_body",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": true,
+      "paint_zone": "accent",
+      "material": "PAINT_ACCENT",
+      "material_class": "plastic_composite",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "mirror-cap-right",
+      "name": "mirror cap right",
+      "assembly": "exterior_body",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": true,
+      "paint_zone": "accent",
+      "material": "PAINT_ACCENT",
+      "material_class": "plastic_composite",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "bumper-front",
+      "name": "bumper front",
+      "assembly": "exterior_trim",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-plastic-textured-black",
+      "material_class": "plastic_composite",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "bumper-rear",
+      "name": "bumper rear",
+      "assembly": "exterior_trim",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-plastic-textured-black",
+      "material_class": "plastic_composite",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "badge-front",
+      "name": "badge front",
+      "assembly": "exterior_trim",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-badge-placeholder",
+      "material_class": "plastic_composite",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.3
+      },
+      "confidence": 0.3
+    },
+    {
+      "id": "windshield",
+      "name": "windshield",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-glass-windshield",
+      "material_class": "glass",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "rear-glass",
+      "name": "rear glass",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-glass-privacy",
+      "material_class": "glass",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "headlamp-left",
+      "name": "headlamp left",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-drl",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "drl",
+        "side": "left"
+      }
+    },
+    {
+      "id": "low-beam-left",
+      "name": "low beam left",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-low",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "low_beam",
+        "side": "left"
+      }
+    },
+    {
+      "id": "headlamp-reflector-left",
+      "name": "headlamp reflector left",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-reflector",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "headlamp-lens-left",
+      "name": "headlamp lens left",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-lens-clear",
+      "material_class": "plastic_composite",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "turn-front-left",
+      "name": "turn front left",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-turn",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "turn",
+        "side": "left"
+      }
+    },
+    {
+      "id": "turn-rear-left",
+      "name": "turn rear left",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-turn",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "turn",
+        "side": "left"
+      }
+    },
+    {
+      "id": "fog-lamp-left",
+      "name": "fog lamp left",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-fog",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "fog",
+        "side": "left"
+      }
+    },
+    {
+      "id": "reverse-lamp-left",
+      "name": "reverse lamp left",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-reverse",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "reverse",
+        "side": "left"
+      }
+    },
+    {
+      "id": "headlamp-right",
+      "name": "headlamp right",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-drl",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "drl",
+        "side": "right"
+      }
+    },
+    {
+      "id": "low-beam-right",
+      "name": "low beam right",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-low",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "low_beam",
+        "side": "right"
+      }
+    },
+    {
+      "id": "headlamp-reflector-right",
+      "name": "headlamp reflector right",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-reflector",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "headlamp-lens-right",
+      "name": "headlamp lens right",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-lens-clear",
+      "material_class": "plastic_composite",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "turn-front-right",
+      "name": "turn front right",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-turn",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "turn",
+        "side": "right"
+      }
+    },
+    {
+      "id": "turn-rear-right",
+      "name": "turn rear right",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-turn",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "turn",
+        "side": "right"
+      }
+    },
+    {
+      "id": "fog-lamp-right",
+      "name": "fog lamp right",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-fog",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "fog",
+        "side": "right"
+      }
+    },
+    {
+      "id": "reverse-lamp-right",
+      "name": "reverse lamp right",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-reverse",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "reverse",
+        "side": "right"
+      }
+    },
+    {
+      "id": "light-bar-front",
+      "name": "light bar front",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-drl",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "drl",
+        "side": "center"
+      }
+    },
+    {
+      "id": "kidney-glow-left",
+      "name": "kidney glow left",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-grille-glow",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "grille_glow",
+        "side": "left"
+      }
+    },
+    {
+      "id": "kidney-glow-right",
+      "name": "kidney glow right",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-grille-glow",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "grille_glow",
+        "side": "right"
+      }
+    },
+    {
+      "id": "brake-lamp-center",
+      "name": "brake lamp center",
+      "assembly": "glass_and_lighting",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-lamp-brake",
+      "material_class": "light",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5,
+      "lamp": {
+        "function": "brake",
+        "side": "center"
+      }
+    },
+    {
+      "id": "running-board-left",
+      "name": "running board left",
+      "assembly": "exterior_trim",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-plastic-textured-black",
+      "material_class": "plastic_composite",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "running-board-right",
+      "name": "running board right",
+      "assembly": "exterior_trim",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-plastic-textured-black",
+      "material_class": "plastic_composite",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "front-skid-plate",
+      "name": "front skid plate",
+      "assembly": "exterior_trim",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-trim-satin-metal",
+      "material_class": "aluminum_sheet",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "front-skid-guard-offroad",
+      "name": "front skid guard offroad",
+      "assembly": "exterior_trim",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-trim-satin-metal",
+      "material_class": "aluminum_sheet",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "tire-front-left",
+      "name": "tire front left",
+      "assembly": "wheels_tires",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-tire-rubber",
+      "material_class": "rubber",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "wheel-front-left",
+      "name": "wheel front left",
+      "assembly": "wheels_tires",
+      "parent": null,
+      "children": [],
+      "category": "wheel",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-wheel-alloy",
+      "material_class": "aluminum_casting",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "tire-front-right",
+      "name": "tire front right",
+      "assembly": "wheels_tires",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-tire-rubber",
+      "material_class": "rubber",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "wheel-front-right",
+      "name": "wheel front right",
+      "assembly": "wheels_tires",
+      "parent": null,
+      "children": [],
+      "category": "wheel",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-wheel-alloy",
+      "material_class": "aluminum_casting",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "tire-rear-left",
+      "name": "tire rear left",
+      "assembly": "wheels_tires",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-tire-rubber",
+      "material_class": "rubber",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "wheel-rear-left",
+      "name": "wheel rear left",
+      "assembly": "wheels_tires",
+      "parent": null,
+      "children": [],
+      "category": "wheel",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-wheel-alloy",
+      "material_class": "aluminum_casting",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "tire-rear-right",
+      "name": "tire rear right",
+      "assembly": "wheels_tires",
+      "parent": null,
+      "children": [],
+      "category": "generic",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-tire-rubber",
+      "material_class": "rubber",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "wheel-rear-right",
+      "name": "wheel rear right",
+      "assembly": "wheels_tires",
+      "parent": null,
+      "children": [],
+      "category": "wheel",
+      "paintable": false,
+      "paint_zone": null,
+      "material": "mat-wheel-alloy",
+      "material_class": "aluminum_casting",
+      "provenance": {
+        "geometry": "estimated",
+        "source_ref": "test fixture",
+        "confidence": 0.5
+      },
+      "confidence": 0.5
+    }
+  ],
+  "explode": {
+    "frame": [
+      0,
+      -700,
+      0
+    ],
+    "body_in_white": [
+      0,
+      0,
+      0
+    ],
+    "interior": [
+      0,
+      500,
+      0
+    ],
+    "closures": [
+      0,
+      1200,
+      0
+    ],
+    "exterior_body": [
+      0,
+      1200,
+      0
+    ],
+    "exterior_trim": [
+      0,
+      1200,
+      0
+    ],
+    "glass_and_lighting": [
+      0,
+      1200,
+      0
+    ],
+    "wheels_tires": [
+      0,
+      -250,
+      0
+    ]
+  },
+  "lamp_sources": [
+    {
+      "id": "low-beam-left",
+      "function": "low_beam",
+      "type": "spot",
+      "position_mm": [
+        1120,
+        900,
+        660
+      ],
+      "direction": [
+        1,
+        -0.16,
+        0.04
+      ],
+      "color": "#fff4e0",
+      "intensity": 120,
+      "distance_m": 45,
+      "angle_deg": 24,
+      "penumbra": 0.55,
+      "side": "left"
+    },
+    {
+      "id": "fog-left",
+      "function": "fog",
+      "type": "spot",
+      "position_mm": [
+        1140,
+        475,
+        680
+      ],
+      "direction": [
+        1,
+        -0.14,
+        0.15
+      ],
+      "color": "#ffffff",
+      "intensity": 40,
+      "distance_m": 18,
+      "angle_deg": 38,
+      "penumbra": 0.7,
+      "side": "left"
+    },
+    {
+      "id": "reverse-left",
+      "function": "reverse",
+      "type": "spot",
+      "position_mm": [
+        -4530,
+        575,
+        590
+      ],
+      "direction": [
+        -1,
+        -0.18,
+        0
+      ],
+      "color": "#ffffff",
+      "intensity": 30,
+      "distance_m": 14,
+      "angle_deg": 40,
+      "penumbra": 0.7,
+      "side": "left"
+    },
+    {
+      "id": "low-beam-right",
+      "function": "low_beam",
+      "type": "spot",
+      "position_mm": [
+        1120,
+        900,
+        -660
+      ],
+      "direction": [
+        1,
+        -0.16,
+        -0.04
+      ],
+      "color": "#fff4e0",
+      "intensity": 120,
+      "distance_m": 45,
+      "angle_deg": 24,
+      "penumbra": 0.55,
+      "side": "right"
+    },
+    {
+      "id": "fog-right",
+      "function": "fog",
+      "type": "spot",
+      "position_mm": [
+        1140,
+        475,
+        -680
+      ],
+      "direction": [
+        1,
+        -0.14,
+        -0.15
+      ],
+      "color": "#ffffff",
+      "intensity": 40,
+      "distance_m": 18,
+      "angle_deg": 38,
+      "penumbra": 0.7,
+      "side": "right"
+    },
+    {
+      "id": "reverse-right",
+      "function": "reverse",
+      "type": "spot",
+      "position_mm": [
+        -4530,
+        575,
+        -590
+      ],
+      "direction": [
+        -1,
+        -0.18,
+        0
+      ],
+      "color": "#ffffff",
+      "intensity": 30,
+      "distance_m": 14,
+      "angle_deg": 40,
+      "penumbra": 0.7,
+      "side": "right"
+    },
+    {
+      "id": "brake-glow",
+      "function": "brake",
+      "type": "point",
+      "position_mm": [
+        -4600,
+        1000,
+        0
+      ],
+      "color": "#ff2020",
+      "intensity": 1.5,
+      "distance_m": 3,
+      "side": "center"
+    }
+  ],
+  "materials_ref": "materials.json",
+  "paints_ref": "paints.json",
+  "defaults": {
+    "paint": "paint-solid-gloss-default"
+  },
+  "options": {
+    "material_slots": {
+      "seats": {
+        "label": "Seat upholstery",
+        "group": "interior",
+        "default": "mat-leather-black",
+        "choices": [
+          "mat-leather-black",
+          "mat-leather-sand",
+          "mat-fabric-knit",
+          "mat-leather-ocean"
+        ]
+      },
+      "interior_wood": {
+        "label": "Wood trim",
+        "group": "interior",
+        "default": "mat-wood-open-pore",
+        "choices": [
+          "mat-wood-open-pore",
+          "mat-wood-ash-light"
+        ]
+      },
+      "wheels": {
+        "label": "Wheel finish",
+        "group": "exterior",
+        "default": "mat-wheel-alloy",
+        "choices": [
+          "mat-wheel-alloy",
+          "mat-chrome",
+          "mat-trim-anodized-dark"
+        ]
+      },
+      "cladding": {
+        "label": "Cladding & arch lips",
+        "group": "exterior",
+        "default": "mat-plastic-textured-black",
+        "choices": [
+          "mat-plastic-textured-black",
+          "mat-plastic-gloss-black",
+          "PAINT_ACCENT"
+        ],
+        "exclude_parts": [
+          "tonneau-cover",
+          "running-board-left",
+          "running-board-right"
+        ]
+      }
+    },
+    "part_variants": {
+      "side_steps": {
+        "label": "Side steps",
+        "group": "exterior",
+        "default": "none",
+        "choices": {
+          "none": {
+            "label": "None",
+            "parts": []
+          },
+          "boards": {
+            "label": "Running boards",
+            "parts": [
+              "running-board-left",
+              "running-board-right"
+            ]
+          }
+        }
+      },
+      "front_protection": {
+        "label": "Front protection",
+        "group": "exterior",
+        "default": "standard",
+        "choices": {
+          "standard": {
+            "label": "Standard skid strip",
+            "parts": [
+              "front-skid-plate"
+            ]
+          },
+          "offroad": {
+            "label": "Off-road skid guard",
+            "parts": [
+              "front-skid-guard-offroad"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "assembly_sequence": [
+    {
+      "id": "biw",
+      "stage": 1,
+      "name": "Body-in-white",
+      "description": "Floor, pillars, roof rails and rockers are joined into the body shell.",
+      "parts": [
+        "floor-pan",
+        "rocker-left",
+        "rocker-right",
+        "pillar-a-left",
+        "pillar-a-right",
+        "pillar-b-left",
+        "pillar-b-right",
+        "roof-rail-left",
+        "roof-rail-right",
+        "shock-tower-front"
+      ],
+      "from_mm": [
+        0,
+        1500,
+        0
+      ],
+      "per_part_s": 0.35,
+      "camera": "three-quarter"
+    },
+    {
+      "id": "marriage",
+      "stage": 2,
+      "name": "Chassis marriage",
+      "description": "Frame rails, crossmember and the battery pack are raised into the body.",
+      "parts": [
+        "frame-rail-left",
+        "frame-rail-right",
+        "crossmember-front",
+        "battery-pack",
+        "no-such-part"
+      ],
+      "from_mm": [
+        0,
+        -900,
+        0
+      ],
+      "per_part_s": 0.5
+    },
+    {
+      "id": "closures",
+      "stage": 3,
+      "name": "Closures",
+      "description": "Doors, hood and tailgate are hung on their hinges.",
+      "parts": [
+        "door-front-left",
+        "door-front-left-glass",
+        "door-front-right",
+        "door-front-right-glass",
+        "hood",
+        "tailgate",
+        "floor-pan"
+      ],
+      "from_mm": [
+        0,
+        300,
+        1400
+      ],
+      "camera": "side"
+    },
+    {
+      "id": "brakes",
+      "stage": 4,
+      "name": "Brakes",
+      "description": "Rotors and calipers are bolted to the hubs.",
+      "parts": [
+        "brake-rotor-front-left",
+        "caliper-front-left",
+        "brake-rotor-front-right",
+        "caliper-front-right",
+        "brake-rotor-rear-left",
+        "caliper-rear-left",
+        "brake-rotor-rear-right",
+        "caliper-rear-right"
+      ],
+      "from_mm": [
+        0,
+        0,
+        1000
+      ],
+      "per_part_s": 0.3
+    }
+  ]
+}

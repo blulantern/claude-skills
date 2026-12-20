@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "vehicle-spec.schema.json",
+  "title": "Vehicle model spec",
+  "type": "object",
+  "required": ["schema_version", "vehicle", "units", "coordinate_system", "dimensions", "assumptions", "assemblies", "parts", "materials_ref", "paints_ref"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "vehicle": {
+      "type": "object",
+      "required": ["id", "make", "model", "body_style", "doors", "seats"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "make": { "type": "string" }, "model": { "type": "string" },
+        "body_style": { "enum": ["pickup", "suv", "sedan", "hatch", "coupe", "wagon", "van", "convertible", "roadster"] },
+        "doors": { "type": "integer", "minimum": 0 }, "seats": { "type": "integer", "minimum": 1 },
+        "handedness": { "enum": ["LHD", "RHD"] }
+      }
+    },
+    "units": { "const": "mm" },
+    "coordinate_system": { "const": "x_fwd_y_up_z_left_origin_front_axle_ground" },
+    "dimensions": {
+      "type": "object",
+      "required": ["overall_length", "overall_width_excl_mirrors", "overall_height", "wheelbase", "track_front", "track_rear"],
+      "additionalProperties": { "$ref": "#/$defs/dimension" }
+    },
+    "assumptions": { "type": "array", "items": { "type": "object", "required": ["id", "text", "reason"] } },
+    "blueprint": {
+      "type": "object",
+      "required": ["file", "x_anchors_side_u"],
+      "properties": { "x_anchors_side_u": { "type": "array", "minItems": 2, "items": { "type": "array", "prefixItems": [{ "type": "number" }, { "type": "number" }] } } }
+    },
+    "body_shell": { "type": "object", "required": ["u_range", "bottom", "top_center", "greenhouse", "zones"] },
+    "assemblies": {
+      "type": "array",
+      "items": { "type": "object", "required": ["id", "name"], "properties": { "id": { "enum": ["frame", "body_in_white", "interior", "closures", "exterior_body", "exterior_trim", "glass_and_lighting", "wheels_tires"] } } }
+    },
+    "parts": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/part" } },
+    "explode": { "type": "object", "additionalProperties": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 } },
+    "materials_ref": { "type": "string" },
+    "paints_ref": { "type": "string" },
+    "triangle_budget": { "type": "object", "additionalProperties": { "type": "integer" } }
+  },
+  "$defs": {
+    "provenance": {
+      "type": "object",
+      "required": ["geometry", "confidence"],
+      "properties": {
+        "geometry": { "enum": ["source_file", "wireframe", "public_spec", "photo_measured", "estimated", "analogy_r2"] },
+        "source_ref": { "type": "string" },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "dimension": {
+      "type": "object",
+      "required": ["value", "unit", "provenance", "confidence"],
+      "properties": {
+        "unit": { "type": "string" },
+        "provenance": { "enum": ["source_file", "wireframe", "public_spec", "photo_measured", "estimated", "analogy_r2"] },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "tolerance_mm": { "type": "number", "minimum": 0 },
+        "measure_parts": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "part": {
+      "type": "object",
+      "required": ["id", "name", "assembly", "parent", "provenance"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" },
+        "assembly": { "enum": ["frame", "body_in_white", "interior", "closures", "exterior_body", "exterior_trim", "glass_and_lighting", "wheels_tires"] },
+        "parent": { "type": ["string", "null"] },
+        "paintable": { "type": "boolean" },
+        "material": { "type": "string" },
+        "mirror_of": { "type": ["string", "null"] },
+        "construction": {
+          "type": "object",
+          "properties": {
+            "engine": { "enum": ["three", "openscad"] },
+            "method": { "type": "string" },
+            "scad": { "type": "object", "required": ["file", "module"] },
+            "params": { "type": "object" }
+          }
+        },
+        "articulation": {
+          "type": "object",
+          "required": ["type", "axis", "pivot_mm"],
+          "properties": { "type": { "enum": ["hinge", "slide", "none"] }, "axis": { "type": "array", "minItems": 3, "maxItems": 3 }, "pivot_mm": { "type": "array", "minItems": 3, "maxItems": 3 } }
+        },
+        "tri_budget": { "type": ["integer", "null"] },
+        "provenance": { "$ref": "#/$defs/provenance" }
+      },
+      "allOf": [
+        { "if": { "properties": { "mirror_of": { "type": "null" } } }, "then": { "required": ["construction"] } }
+      ]
+    }
+  }
+}

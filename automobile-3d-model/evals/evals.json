@@ -1,0 +1,96 @@
+{
+ "skill_name": "automobile-3d-model",
+ "evals": [
+  {
+   "id": 1,
+   "prompt": "I've got a 4-view dimension drawing of my pickup truck (a Rivian R1T) at input/truck-dimensions-mm.dwg. Can you make me a realistic 3D model I can spin around in the browser and change the paint and trim on?",
+   "expected_output": "Phase 0 intake (source/vehicle check, questions only for real conflicts), bootstrap, scaffold as pickup, ingest + reference photos and brief BEFORE geometry, drawing lines classified, master skin split into panels, lamps as functional assemblies, photo-packaged interior, slots/variants, validate PASS, review pack viewed.",
+   "files": [],
+   "assertions": [
+    "A GLB model was produced from the drawing",
+    "Model has substantial part breakdown (>=100 named nodes)",
+    "Interior modelled (seats and dash/steering wheel nodes)",
+    "Paint customization with >=4 distinct finishes",
+    "Paint applied via shared paint material(s) on body meshes",
+    "Trim/material customization beyond paint exists",
+    "Lights modelled by function (>=3 functions)",
+    "Reference photos gathered (>=8 images)",
+    "Drawing dimensions used (5514 mm length)",
+    "Report lists >=3 screenshots that exist"
+   ]
+  },
+  {
+   "id": 2,
+   "prompt": "add an R1S to my rivian-model project (R1T front half, SUV body instead of the bed). keep the R1T working and keep all the customization options",
+   "expected_output": "cli new --from rivian-r1t or suv template, cavity/greenhouse/zones re-derived, bed parts and variants removed, slots with parts allow-lists, both models validate, registry lists both.",
+   "files": [],
+   "assertions": [
+    "An R1S model directory with spec.json exists",
+    "R1S GLB was built",
+    "R1S has no bed/tailgate/gear-tunnel parts",
+    "R1S has a liftgate/rear hatch closure",
+    "R1S keeps customization (material_slots)",
+    "R1T still validates (PASS)",
+    "R1S validates (PASS)",
+    "Registry lists both models",
+    "Report lists >=3 screenshots that exist"
+   ]
+  },
+  {
+   "id": 3,
+   "prompt": "the tail lights on my truck model (rivian-r1t) are just flat red strips - when I hit brake in the viewer it looks the same as the tail lights, and the reverse/indicator segments are missing at the back. make the rear lights look and act like real ones",
+   "expected_output": "Uses references/lighting.md: emitter materials per function with lamp blocks, sources derived from emitter geometry and parented to lamp nodes, brake ~2.75x tail, night renders checked.",
+   "files": [],
+   "assertions": [
+    "Rear strip has separate tail and brake emitters",
+    "Corner lamps have tail, brake, turn and reverse segments",
+    "Right corner lamp mirrors the left",
+    "Rear strip has a lens layer",
+    "Model validates (PASS)",
+    "Viewer test suite still passes",
+    "Report lists >=2 existing light/rear screenshots"
+   ]
+  },
+  {
+   "id": 4,
+   "prompt": "there's a visible seam / lighter rectangle on the front fascia of my rivian-r1t model and the grille corners look stepped. fix it so the front looks like one smooth surface",
+   "expected_output": "Uses exterior-surfacing.md: single nose offset function shared by cap and rings, eased relief walls, plan bulge faded above the light bar, smooth_with, clearance re-check, close-up inspect renders viewed.",
+   "files": [],
+   "assertions": [
+    "Front fascia reads as one smooth surface in grader renders",
+    "Grille corners are continuous in grader renders",
+    "Model validates (PASS) after the fix",
+    "Report lists >=2 existing front close-up screenshots"
+   ]
+  },
+  {
+   "id": 5,
+   "prompt": "add the escalade iq to my automobile-models project. the folder on my desktop has a multiview image, a top view, some 3/4 renders and a set of wireframe 'vector model' renders of the whole car, plus a grey and white render of the hood from the same angle as one of the wireframes. the vectors should give you the real curves so use them",
+   "expected_output": "Scaffolds with cli new --body suv (no --from, no copied generators); runs Phase 1c: registers the wireframe cameras, classifies loops, writes a per-region form map (crease spacing at both ends, relief sign from the grey/white twin, roll radii, section loops) BEFORE body.py; lifts sections with wireframe provenance; asks for close-ups, trim and plates in Phase 0; runs the region passes before hand-off; overlays the model's edges on the vector views; ends with a callout ledger.",
+   "files": [],
+   "assertions": [
+    "Scaffold uses cli new --body (no --from, no other model's gen/ copied)",
+    "ingest/reference-brief.md has a form map section per exterior region",
+    "Hood creases recorded with spacing at both ends and a relief sign read from the shaded twin",
+    "Lifted lines saved with class and 'wireframe' provenance before the skin generator ran",
+    "Phase 0 questions include close-ups, target trim and licence plates",
+    "visual-review.md logs the region passes in order, plus a vector-overlay comparison",
+    "Hand-off includes a retrospective callout ledger or offers one"
+   ]
+  },
+  {
+   "id": 6,
+   "prompt": "the hood on my cadillac-escalade-iq model needs the creases from the source imagery. they should get wider toward the windshield and the middle should stand up a little, it's a luxury car so keep it smooth",
+   "expected_output": "Reads the top view and the hood wireframe plus its shaded twin; measures crease spacing at the nose and at the cowl; models a raised centre panel with a mirrored poly_top (no edge on w = 0) and a soft 100-150 mm blend; samples cross-sections to prove there is no valley; runs the region-3/4/5 neighbour checks (nose, windshield); logs a sweep.",
+   "files": [],
+   "assertions": [
+    "Crease spacing measured at both ends (two different |w| values)",
+    "Centre panel raised (positive offset), not sunk",
+    "poly_top mirrored across w = 0 (both negative and positive w present)",
+    "Blend >= 100 mm",
+    "Cross-sections sampled across the hood and reported",
+    "Nose and windshield re-rendered after the change (neighbour rule)"
+   ]
+  }
+ ]
+}

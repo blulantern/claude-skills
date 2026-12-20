@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0.0",
+  "notes": "Finish parameters map onto THREE.MeshPhysicalMaterial. 'flake' is implemented in the viewer as a procedural normal map; 'baseColorMode'/'sheenColorMode' are viewer-side colour transforms. Colour names are generic, not manufacturer trademarks.",
+  "finishes": {
+    "matte": {
+      "label": "Matte",
+      "metalness": 0,
+      "roughness": 0.85,
+      "clearcoat": 0,
+      "clearcoatRoughness": 0
+    },
+    "satin": {
+      "label": "Satin",
+      "metalness": 0.05,
+      "roughness": 0.5,
+      "clearcoat": 0.35,
+      "clearcoatRoughness": 0.4
+    },
+    "gloss": {
+      "label": "Gloss",
+      "metalness": 0,
+      "roughness": 0.3,
+      "clearcoat": 1,
+      "clearcoatRoughness": 0.03
+    },
+    "metallic": {
+      "label": "Metallic",
+      "metalness": 0.8,
+      "roughness": 0.38,
+      "clearcoat": 1,
+      "clearcoatRoughness": 0.03,
+      "flake": {
+        "scale": 0.6,
+        "strength": 0.35
+      }
+    },
+    "pearlescent": {
+      "label": "Pearlescent",
+      "metalness": 0.25,
+      "roughness": 0.32,
+      "clearcoat": 1,
+      "clearcoatRoughness": 0.03,
+      "sheen": 1,
+      "sheenRoughness": 0.35,
+      "sheenColorMode": "tint_shift",
+      "iridescence": 0.35,
+      "iridescenceIOR": 1.35,
+      "iridescenceThicknessRange": [
+        200,
+        450
+      ],
+      "flake": {
+        "scale": 0.4,
+        "strength": 0.15
+      }
+    },
+    "candy": {
+      "label": "Candy",
+      "metalness": 0.9,
+      "roughness": 0.18,
+      "clearcoat": 1,
+      "clearcoatRoughness": 0,
+      "baseColorMode": "saturate_dark",
+      "flake": {
+        "scale": 0.5,
+        "strength": 0.25
+      }
+    },
+    "iridescent": {
+      "label": "Iridescent",
+      "metalness": 0.65,
+      "roughness": 0.22,
+      "clearcoat": 1,
+      "clearcoatRoughness": 0.03,
+      "iridescence": 1,
+      "iridescenceIOR": 1.8,
+      "iridescenceThicknessRange": [
+        100,
+        800
+      ]
+    }
+  },
+  "presets": [
+    {
+      "id": "paint-solid-gloss-default",
+      "name": "Forest Green",
+      "color": "#2f5d4e",
+      "finish": "gloss"
+    },
+    {
+      "id": "paint-glacier-white",
+      "name": "Glacier White",
+      "color": "#eef0ef",
+      "finish": "gloss"
+    },
+    {
+      "id": "paint-midnight-black",
+      "name": "Midnight Black",
+      "color": "#0c0d0f",
+      "finish": "gloss"
+    },
+    {
+      "id": "paint-storm-grey-matte",
+      "name": "Storm Grey Matte",
+      "color": "#5a5f63",
+      "finish": "matte"
+    },
+    {
+      "id": "paint-desert-satin",
+      "name": "Desert Sand Satin",
+      "color": "#b9a27f",
+      "finish": "satin"
+    },
+    {
+      "id": "paint-ocean-blue-metallic",
+      "name": "Ocean Blue Metallic",
+      "color": "#1d4f7a",
+      "finish": "metallic"
+    },
+    {
+      "id": "paint-silver-metallic",
+      "name": "Silver Metallic",
+      "color": "#a8adb2",
+      "finish": "metallic"
+    },
+    {
+      "id": "paint-pearl-white",
+      "name": "Pearl White",
+      "color": "#f2efe8",
+      "finish": "pearlescent"
+    },
+    {
+      "id": "paint-pearl-jade",
+      "name": "Jade Pearl",
+      "color": "#3d7a68",
+      "finish": "pearlescent"
+    },
+    {
+      "id": "paint-candy-red",
+      "name": "Candy Red",
+      "color": "#9b0a14",
+      "finish": "candy"
+    },
+    {
+      "id": "paint-candy-cobalt",
+      "name": "Candy Cobalt",
+      "color": "#122f8c",
+      "finish": "candy"
+    },
+    {
+      "id": "paint-iridescent-violet",
+      "name": "Chroma Violet",
+      "color": "#5b3a8c",
+      "finish": "iridescent"
+    },
+    {
+      "id": "paint-iridescent-teal",
+      "name": "Chroma Teal",
+      "color": "#1f7f86",
+      "finish": "iridescent"
+    },
+    {
+      "id": "paint-rally-red",
+      "name": "Rally Red",
+      "color": "#b3261e",
+      "finish": "gloss"
+    },
+    {
+      "id": "paint-fixture-blue-ridge",
+      "name": "Blue Ridge Metallic",
+      "oem_code": "C1X",
+      "years": "2026-",
+      "verified": true,
+      "color": "#2b4c7e",
+      "finish": "metallic",
+      "models": [
+        "test-vehicle"
+      ]
+    },
+    {
+      "id": "paint-plain-only-green",
+      "name": "Plain Green",
+      "oem_code": "P01",
+      "verified": false,
+      "color": "#2e6b3a",
+      "finish": "gloss",
+      "models": [
+        "test-vehicle-plain"
+      ]
+    },
+    {
+      "id": "paint-fixture-frozen-tuned",
+      "name": "Frozen Tuned Grey",
+      "color": "#3a3b3f",
+      "finish": "satin",
+      "models": [
+        "test-vehicle"
+      ],
+      "params": {
+        "metalness": 0.45,
+        "roughness": 0.52,
+        "flakeStrength": 0.07,
+        "clearcoat": 3,
+        "bogus": 1
+      }
+    },
+    {
+      "id": "two-tone-midnight-black-over-candy-red",
+      "kind": "two_tone",
+      "name": "Midnight Black over Candy Red",
+      "upper": "paint-midnight-black",
+      "lower": "paint-candy-red",
+      "models": [
+        "test-vehicle"
+      ]
+    },
+    {
+      "id": "two-tone-white-over-blue-ridge",
+      "kind": "two_tone",
+      "name": "Glacier White over Blue Ridge",
+      "upper": "paint-glacier-white",
+      "lower": "paint-fixture-blue-ridge",
+      "models": [
+        "test-vehicle",
+        "test-vehicle-plain"
+      ]
+    },
+    {
+      "id": "two-tone-other-model",
+      "kind": "two_tone",
+      "name": "Other model only",
+      "upper": "paint-glacier-white",
+      "lower": "paint-midnight-black",
+      "models": [
+        "some-other-model"
+      ]
+    }
+  ],
+  "zones": {
+    "body": {
+      "material": "PAINT_BODY",
+      "default": "paint-solid-gloss-default"
+    },
+    "accent": {
+      "material": "PAINT_ACCENT",
+      "default": {
+        "color": "#1b1c1e",
+        "finish": "satin"
+      }
+    },
+    "caliper": {
+      "material": "PAINT_CALIPER",
+      "default": {
+        "color": "#e6b422",
+        "finish": "gloss"
+      }
+    },
+    "lower": {
+      "material": "PAINT_LOWER",
+      "label": "Lower body (two-tone)",
+      "default": null,
+      "split": "lower"
+    }
+  }
+}

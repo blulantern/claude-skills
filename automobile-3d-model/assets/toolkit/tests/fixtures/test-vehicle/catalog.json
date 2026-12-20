@@ -1,0 +1,129 @@
+{
+  "source": "test fixture (synthetic)",
+  "categories": [
+    {
+      "group": "Brakes",
+      "category": "Front Wheel Brake",
+      "slug": "brakes--front-wheel-brake",
+      "url": "https://example.invalid/brakes/front-wheel-brake",
+      "diagrams": [
+        {
+          "index": 1,
+          "title": "Front wheel brake",
+          "image": "catalog/diagrams/brakes--front-wheel-brake-1.png",
+          "parts": [
+            {
+              "callout": "1",
+              "name": "Fixed Caliper",
+              "part_number": "190-421-12-00",
+              "description": "Left, 6-piston",
+              "side": "left",
+              "price_usd": 1420.5
+            },
+            {
+              "callout": "1",
+              "name": "Fixed Caliper",
+              "part_number": "190-421-13-00",
+              "description": "Right, 6-piston",
+              "side": "right",
+              "price_usd": 1420.5
+            },
+            {
+              "callout": "2",
+              "name": "Brake Disc",
+              "part_number": "000-421-56-12",
+              "description": "390 x 36 mm",
+              "side": null,
+              "price_usd": 389
+            },
+            {
+              "callout": "3",
+              "name": "Brake Pad Set",
+              "part_number": "000-420-71-04",
+              "description": "",
+              "side": null,
+              "price_usd": 212.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Body",
+      "category": "Hood",
+      "slug": "body--hood",
+      "url": "https://example.invalid/body/hood",
+      "diagrams": [
+        {
+          "index": 1,
+          "title": "Hood and hinges",
+          "image": "catalog/diagrams/body--hood-1.png",
+          "parts": [
+            {
+              "callout": "1",
+              "name": "Hood",
+              "part_number": "290-880-01-57",
+              "description": "Aluminium",
+              "side": null,
+              "price_usd": 2210
+            },
+            {
+              "callout": "4",
+              "name": "Hood Hinge",
+              "part_number": "290-880-02-00",
+              "description": "",
+              "side": "left",
+              "price_usd": 96.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "group": "Body",
+      "category": "Front Door",
+      "slug": "body--front-door",
+      "url": "https://example.invalid/body/front-door",
+      "diagrams": [
+        {
+          "index": 1,
+          "title": "Front door shell",
+          "image": "catalog/diagrams/body--front-door-1.png",
+          "parts": [
+            {
+              "callout": "1",
+              "name": "Door Shell",
+              "part_number": "290-720-10-05",
+              "description": "",
+              "side": "left",
+              "price_usd": 1830
+            },
+            {
+              "callout": "7",
+              "name": "Door Seal",
+              "part_number": "290-720-12-00",
+              "description": "",
+              "side": "left",
+              "price_usd": 74.1
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Door handle (no image)",
+          "image": null,
+          "parts": [
+            {
+              "callout": "3",
+              "name": "Door Handle",
+              "part_number": "290-760-01-00",
+              "description": "Flush, electric",
+              "side": "left",
+              "price_usd": 310
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

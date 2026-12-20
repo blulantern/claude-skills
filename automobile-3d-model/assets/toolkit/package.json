@@ -1,0 +1,38 @@
+{
+  "name": "automobile-3d-models",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Spec-driven pipeline for building detailed, customizable 3D automobile models (GLB + three.js viewer).",
+  "scripts": {
+    "extract": "node tools/ingest/extract-dwg.mjs",
+    "build": "node tools/cli.mjs build",
+    "validate": "node tools/cli.mjs validate",
+    "serve": "node tools/serve.mjs",
+    "render": "node tools/render.mjs",
+    "test": "node tests/fixtures/make-fixture.mjs && node --test --test-concurrency=1 'tests/*.spec.mjs'",
+    "cli": "node tools/cli.mjs",
+    "export": "node tools/cli.mjs export",
+    "review": "node tools/review-pack.mjs",
+    "inspect": "node tools/inspect/inspect.mjs",
+    "regress": "node tools/inspect/regress.mjs",
+    "web": "node tools/cli.mjs web",
+    "build:site": "node tools/site-build.mjs"
+  },
+  "dependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@mlightcad/libredwg-web": "^0.7.15",
+    "ajv": "^8.20.0",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "jpeg-js": "^0.4.4",
+    "meshoptimizer": "^1.3.0",
+    "pngjs": "^7.0.0",
+    "three": "^0.186.1",
+    "three-mesh-bvh": "^0.9.16"
+  },
+  "devDependencies": {
+    "playwright": "^1.64.0"
+  }
+}

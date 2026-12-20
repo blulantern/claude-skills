@@ -1,0 +1,33 @@
+<!doctype html><html><head><style>html,body{margin:0;background:#dfe3e8}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head><body>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+const q = new URLSearchParams(location.search);
+const W = 1600, H = 900;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.setSize(W, H); document.body.appendChild(r.domElement);
+r.toneMapping = THREE.ACESFilmicToneMapping;
+const scene = new THREE.Scene(); scene.background = new THREE.Color('#dfe3e8');
+scene.environment = new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(), 0.04).texture;
+const sun = new THREE.DirectionalLight('#fff', 1.5); sun.position.set(3, 6, 4); scene.add(sun);
+const g = await new GLTFLoader().loadAsync(q.get('f'));
+scene.add(g.scene);
+const hide = (q.get('hide') || '').split(',').filter(Boolean);
+if (q.get('acc') !== '1') g.scene.traverse((o) => { if (o.userData?.category === 'accessory') o.visible = false; }); // bolt-on variants off unless &acc=1
+g.scene.traverse((o) => { if (hide.some((h) => o.name.includes(h))) o.visible = false; });
+const box = new THREE.Box3().setFromObject(g.scene); const c = box.getCenter(new THREE.Vector3());
+const v = q.get('v') || 'front-3q';
+const ortho = ['front','rear','left','right','top'].includes(v);
+let cam;
+const s = 3.4;
+if (ortho) { cam = new THREE.OrthographicCamera(-s * W / H, s * W / H, s, -s, 0.1, 100); }
+else cam = new THREE.PerspectiveCamera(30, W / H, 0.1, 100);
+const P = { front: [0, 0, 10], rear: [0, 0, -10], left: [10, 0, 0], right: [-10, 0, 0], top: [0, 10, 0.001], 'front-3q': [6.5, 3.2, 8], 'rear-3q': [-6, 3.5, -8], 'side-low': [9, 0.9, 1.5], 'interior': [0.6, 2.4, 1.8], 'bed': [-4, 4.5, -6] }[v];
+cam.position.set(c.x + P[0], c.y + P[1], c.z + P[2]);
+if (q.get('zoom')) { const z = +q.get('zoom'); if (ortho) { cam.zoom = z; } else cam.fov /= z; cam.updateProjectionMatrix(); }
+const tgt = q.get('t') ? new THREE.Vector3(...q.get('t').split(',').map(Number)) : c;
+cam.lookAt(tgt);
+r.render(scene, cam); window.__ready = true;
+</script></body></html>

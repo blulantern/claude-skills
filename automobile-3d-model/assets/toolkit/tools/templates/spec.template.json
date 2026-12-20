@@ -1,0 +1,2860 @@
+{
+ "schema_version": "1.0.0",
+ "vehicle": {
+  "id": "TBD",
+  "make": "TBD",
+  "model": "TBD",
+  "year": null,
+  "trim": "TBD",
+  "body_style": "sedan",
+  "doors": 4,
+  "seats": 5,
+  "drive": "TBD",
+  "handedness": "LHD"
+ },
+ "units": "mm",
+ "coordinate_system": "x_fwd_y_up_z_left_origin_front_axle_ground",
+ "dimensions": {
+  "overall_length": {
+   "value": 0,
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0,
+   "tolerance_mm": 28
+  },
+  "overall_width_excl_mirrors": {
+   "value": 0,
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0,
+   "tolerance_mm": 21
+  },
+  "overall_width_incl_mirrors": {
+   "value": 0,
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0,
+   "tolerance_mm": 60
+  },
+  "overall_height": {
+   "value": 0,
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0,
+   "tolerance_mm": 20
+  },
+  "wheelbase": {
+   "value": 0,
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0,
+   "tolerance_mm": 10
+  },
+  "track_front": {
+   "value": 0,
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0,
+   "tolerance_mm": 25
+  },
+  "track_rear": {
+   "value": 0,
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0,
+   "tolerance_mm": 25
+  },
+  "front_overhang": {
+   "value": 0,
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0,
+   "tolerance_mm": 20
+  },
+  "rear_overhang": {
+   "value": 0,
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0,
+   "tolerance_mm": 20
+  },
+  "ground_clearance": {
+   "value": 0,
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0,
+   "tolerance_mm": 15
+  },
+  "tire_outer_diameter": {
+   "value": 0,
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0,
+   "tolerance_mm": 10
+  },
+  "tire_section_width": {
+   "value": 0,
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0,
+   "tolerance_mm": 5
+  },
+  "tire_aspect_ratio": {
+   "value": 0,
+   "unit": "%",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0
+  },
+  "wheel_diameter_in": {
+   "value": 0,
+   "unit": "in",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0
+  },
+  "bed_length": {
+   "value": 0,
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0,
+   "tolerance_mm": 30
+  },
+  "bed_width_between_rails": {
+   "value": 0,
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0,
+   "tolerance_mm": 20
+  },
+  "seat_h_point_front": {
+   "value": [
+    -1560,
+    900
+   ],
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0
+  },
+  "steering_wheel_center": {
+   "value": [
+    -1150,
+    1010,
+    390
+   ],
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0
+  },
+  "windshield_base_xy": {
+   "value": [
+    -471.1,
+    1300
+   ],
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0
+  },
+  "a_pillar_top_xy": {
+   "value": [
+    -1143.7,
+    1765
+   ],
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0
+  },
+  "roof_apex_xy": {
+   "value": [
+    -2374.5,
+    1844
+   ],
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0
+  },
+  "driver_eye_point": {
+   "value": [
+    -1720,
+    1500,
+    390
+   ],
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0
+  },
+  "driver_eye_target": {
+   "value": [
+    -700,
+    1080,
+    250
+   ],
+   "unit": "mm",
+   "provenance": "estimated",
+   "source_ref": "TODO: fill from ingest",
+   "confidence": 0
+  }
+ },
+ "assumptions": [
+  {
+   "id": "A0",
+   "text": "Template: every u/v table, outline, sculpt curve, relief profile and part position was copied from the Rivian R1T and must be re-derived from this vehicle's blueprint and reference photos.",
+   "reason": "scaffolded by tools/cli.mjs new"
+  }
+ ],
+ "blueprint": {
+  "file": "ingest/blueprint.json",
+  "x_anchors_side_u": [
+   [
+    0,
+    900
+   ],
+   [
+    840,
+    0
+   ],
+   [
+    4430,
+    -3450
+   ],
+   [
+    5520,
+    -4615
+   ]
+  ],
+  "top_u_scale": 1,
+  "notes": "TODO: [[nose_u, front_overhang],[front_axle_u,0],[rear_axle_u,-wheelbase],[tail_u,-(wheelbase+rear_overhang)]]"
+ },
+ "body_shell": {
+  "notes": "TODO: re-trace tables, zones, sculpt curves (tools/ingest/chain-curves.mjs), front_relief from photos. Values are R1T placeholders.",
+  "u_range": [
+   0,
+   5517.6
+  ],
+  "station_step_u": 16,
+  "arch_step_mm": 10,
+  "bottom": [
+   [
+    0,
+    560
+   ],
+   [
+    100,
+    492
+   ],
+   [
+    200,
+    450
+   ],
+   [
+    330,
+    420
+   ],
+   [
+    600,
+    400
+   ],
+   [
+    839,
+    385
+   ],
+   [
+    1300,
+    372
+   ],
+   [
+    2000,
+    375
+   ],
+   [
+    2800,
+    385
+   ],
+   [
+    3200,
+    390
+   ],
+   [
+    3900,
+    398
+   ],
+   [
+    4430,
+    400
+   ],
+   [
+    4900,
+    430
+   ],
+   [
+    5000,
+    468
+   ],
+   [
+    5300,
+    546
+   ],
+   [
+    5450,
+    592
+   ],
+   [
+    5517.6,
+    650
+   ]
+  ],
+  "top_center": [
+   [
+    0,
+    1150
+   ],
+   [
+    40,
+    1205
+   ],
+   [
+    138,
+    1243
+   ],
+   [
+    276,
+    1272
+   ],
+   [
+    414,
+    1291
+   ],
+   [
+    552,
+    1303
+   ],
+   [
+    828,
+    1318
+   ],
+   [
+    1104,
+    1323
+   ],
+   [
+    1241,
+    1325
+   ],
+   [
+    1330,
+    1318
+   ],
+   [
+    1400,
+    1300
+   ],
+   [
+    2000,
+    1312
+   ],
+   [
+    2600,
+    1322
+   ],
+   [
+    3400,
+    1336
+   ],
+   [
+    3600,
+    1342
+   ],
+   [
+    3700,
+    1360
+   ],
+   [
+    3800,
+    1380
+   ],
+   [
+    5000,
+    1381
+   ],
+   [
+    5300,
+    1382
+   ],
+   [
+    5430,
+    1376
+   ],
+   [
+    5480,
+    1368
+   ],
+   [
+    5517.6,
+    1310
+   ]
+  ],
+  "crown": 25,
+  "shoulder_radius": 120,
+  "shoulder_radius_by_u": [
+   [
+    0,
+    140
+   ],
+   [
+    1300,
+    140
+   ],
+   [
+    1380,
+    70
+   ],
+   [
+    3600,
+    70
+   ],
+   [
+    3800,
+    110
+   ],
+   [
+    5517.6,
+    110
+   ]
+  ],
+  "plan_half": {
+   "from": "top_view",
+   "exclude_u": [
+    [
+     1560,
+     1900
+    ]
+   ],
+   "min": 300,
+   "scale": 1
+  },
+  "section_profile": {
+   "from": "front_view",
+   "y_range": [
+    420,
+    1180
+   ],
+   "below": 0.96
+  },
+  "well_half": 690,
+  "wheel_arches": [
+   {
+    "axle": "front",
+    "center_y": 433,
+    "radius": 520
+   },
+   {
+    "axle": "rear",
+    "center_y": 433,
+    "radius": 530,
+    "well_half": 640
+   }
+  ],
+  "cavities": [
+   {
+    "id": "cabin",
+    "u": [
+     1380,
+     3560
+    ],
+    "floor_v": 540,
+    "inner_half": 860
+   },
+   {
+    "id": "bed",
+    "u": [
+     3830,
+     5440
+    ],
+    "floor_v": 870,
+    "inner_half": 690
+   }
+  ],
+  "greenhouse": {
+   "u": [
+    1330,
+    3600
+   ],
+   "belt": [
+    [
+     1330,
+     1300
+    ],
+    [
+     1400,
+     1302
+    ],
+    [
+     2000,
+     1312
+    ],
+    [
+     2600,
+     1322
+    ],
+    [
+     3400,
+     1336
+    ],
+    [
+     3600,
+     1342
+    ]
+   ],
+   "roof": [
+    [
+     1330,
+     1302
+    ],
+    [
+     1450,
+     1380
+    ],
+    [
+     1600,
+     1483
+    ],
+    [
+     1800,
+     1625
+    ],
+    [
+     1931,
+     1720
+    ],
+    [
+     2000,
+     1765
+    ],
+    [
+     2069,
+     1800
+    ],
+    [
+     2207,
+     1822
+    ],
+    [
+     2483,
+     1834
+    ],
+    [
+     3035,
+     1843
+    ],
+    [
+     3311,
+     1844
+    ],
+    [
+     3480,
+     1838
+    ],
+    [
+     3560,
+     1825
+    ],
+    [
+     3600,
+     1812
+    ]
+   ],
+   "belt_half": [
+    [
+     1330,
+     905
+    ],
+    [
+     2000,
+     892
+    ],
+    [
+     3600,
+     882
+    ]
+   ],
+   "roof_half": [
+    [
+     1330,
+     820
+    ],
+    [
+     2000,
+     712
+    ],
+    [
+     3600,
+     690
+    ]
+   ],
+   "roof_edge_radius": 90,
+   "roof_crown": 30
+  },
+  "zones": [
+   {
+    "id": "underbody",
+    "surface": "lower",
+    "segments": [
+     "bottom"
+    ]
+   },
+   {
+    "id": "wheel-liner",
+    "surface": "lower",
+    "segments": [
+     "well",
+     "arch"
+    ]
+   },
+   {
+    "id": "bed-liner",
+    "surface": "lower",
+    "segments": [
+     "cavity_wall",
+     "cavity_floor"
+    ],
+    "u": [
+     3800,
+     5450
+    ]
+   },
+   {
+    "id": "door-card-front",
+    "surface": "lower",
+    "segments": [
+     "cavity_wall"
+    ],
+    "u": [
+     1380,
+     2590
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "door-card-rear",
+    "surface": "lower",
+    "segments": [
+     "cavity_wall"
+    ],
+    "u": [
+     2590,
+     3570
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "cabin-floor-pan",
+    "surface": "lower",
+    "segments": [
+     "cavity_floor"
+    ]
+   },
+   {
+    "id": "rocker",
+    "surface": "lower",
+    "segments": [
+     "side"
+    ],
+    "mirror": "pair",
+    "poly": [
+     [
+      1300,
+      300
+     ],
+     [
+      1300,
+      600
+     ],
+     [
+      1389,
+      598
+     ],
+     [
+      3839,
+      637
+     ],
+     [
+      3900,
+      637
+     ],
+     [
+      3900,
+      300
+     ]
+    ]
+   },
+   {
+    "id": "door-skin-front",
+    "surface": "lower",
+    "segments": [
+     "side",
+     "shoulder",
+     "top"
+    ],
+    "poly": [
+     [
+      1395,
+      1360
+     ],
+     [
+      2585,
+      1360
+     ],
+     [
+      2582,
+      1150
+     ],
+     [
+      2575,
+      800
+     ],
+     [
+      2592,
+      405
+     ],
+     [
+      1420,
+      405
+     ],
+     [
+      1382,
+      800
+     ],
+     [
+      1372,
+      1000
+     ],
+     [
+      1388,
+      1290
+     ]
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "door-skin-rear",
+    "surface": "lower",
+    "segments": [
+     "side",
+     "shoulder",
+     "top"
+    ],
+    "poly": [
+     [
+      2600,
+      1360
+     ],
+     [
+      3550,
+      1360
+     ],
+     [
+      3555,
+      1320
+     ],
+     [
+      3530,
+      1200
+     ],
+     [
+      3460,
+      1090
+     ],
+     [
+      3330,
+      920
+     ],
+     [
+      3220,
+      770
+     ],
+     [
+      3140,
+      420
+     ],
+     [
+      2602,
+      408
+     ]
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "gear-tunnel-door",
+    "surface": "lower",
+    "segments": [
+     "side",
+     "shoulder"
+    ],
+    "poly": [
+     [
+      3545,
+      1214
+     ],
+     [
+      3800,
+      1214
+     ],
+     [
+      3880,
+      1180
+     ],
+     [
+      3960,
+      1110
+     ],
+     [
+      4030,
+      1045
+     ],
+     [
+      3950,
+      950
+     ],
+     [
+      3870,
+      850
+     ],
+     [
+      3800,
+      720
+     ],
+     [
+      3745,
+      610
+     ],
+     [
+      3215,
+      605
+     ],
+     [
+      3330,
+      920
+     ],
+     [
+      3460,
+      1090
+     ],
+     [
+      3530,
+      1200
+     ]
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "front-bumper",
+    "surface": "lower",
+    "segments": [
+     "side",
+     "shoulder",
+     "top"
+    ],
+    "poly": [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      770
+     ],
+     [
+      210,
+      770
+     ],
+     [
+      236,
+      744
+     ],
+     [
+      236,
+      0
+     ]
+    ]
+   },
+   {
+    "id": "rear-bumper",
+    "surface": "lower",
+    "segments": [
+     "side",
+     "shoulder",
+     "top"
+    ],
+    "u": [
+     4950,
+     5600
+    ],
+    "v": [
+     0,
+     770
+    ]
+   },
+   {
+    "id": "hood",
+    "surface": "lower",
+    "segments": [
+     "top",
+     "shoulder"
+    ],
+    "u": [
+     120,
+     1330
+    ],
+    "abs_z": [
+     0,
+     770
+    ]
+   },
+   {
+    "id": "front-fascia",
+    "surface": "lower",
+    "segments": [
+     "side",
+     "shoulder"
+    ],
+    "u": [
+     0,
+     70
+    ],
+    "v": [
+     760,
+     1300
+    ]
+   },
+   {
+    "id": "fender-front",
+    "surface": "lower",
+    "segments": [
+     "side",
+     "shoulder",
+     "top"
+    ],
+    "u": [
+     0,
+     1420
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "tailgate",
+    "surface": "lower",
+    "segments": [
+     "top",
+     "shoulder",
+     "side"
+    ],
+    "u": [
+     5440,
+     5600
+    ],
+    "abs_z": [
+     0,
+     760
+    ]
+   },
+   {
+    "id": "bed-rail",
+    "surface": "lower",
+    "segments": [
+     "top",
+     "shoulder"
+    ],
+    "u": [
+     3800,
+     5600
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "gear-tunnel-top",
+    "surface": "lower",
+    "segments": [
+     "top",
+     "shoulder"
+    ],
+    "u": [
+     3560,
+     3800
+    ]
+   },
+   {
+    "id": "rear-fender",
+    "surface": "lower",
+    "u": [
+     3560,
+     5600
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "body-side",
+    "surface": "lower",
+    "mirror": "pair"
+   },
+   {
+    "id": "door-glass-front",
+    "surface": "greenhouse",
+    "segments": [
+     "g_side"
+    ],
+    "poly": [
+     [
+      1452,
+      1296
+     ],
+     [
+      2122,
+      1800
+     ],
+     [
+      2545,
+      1800
+     ],
+     [
+      2545,
+      1296
+     ]
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "door-glass-rear",
+    "surface": "greenhouse",
+    "segments": [
+     "g_side"
+    ],
+    "poly": [
+     [
+      2700,
+      1296
+     ],
+     [
+      2700,
+      1800
+     ],
+     [
+      3300,
+      1800
+     ],
+     [
+      3430,
+      1762
+     ],
+     [
+      3488,
+      1660
+     ],
+     [
+      3492,
+      1480
+     ],
+     [
+      3452,
+      1402
+     ],
+     [
+      3332,
+      1336
+     ],
+     [
+      3150,
+      1312
+     ],
+     [
+      2700,
+      1312
+     ]
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "windshield",
+    "surface": "greenhouse",
+    "segments": [
+     "g_roof"
+    ],
+    "u": [
+     0,
+     2040
+    ]
+   },
+   {
+    "id": "a-pillar",
+    "surface": "greenhouse",
+    "segments": [
+     "g_edge"
+    ],
+    "u": [
+     0,
+     2040
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "a-pillar",
+    "surface": "greenhouse",
+    "segments": [
+     "g_side"
+    ],
+    "u": [
+     0,
+     1440
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "door-frame-front",
+    "surface": "greenhouse",
+    "segments": [
+     "g_side"
+    ],
+    "u": [
+     1440,
+     2545
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "b-pillar",
+    "surface": "greenhouse",
+    "segments": [
+     "g_side"
+    ],
+    "u": [
+     2545,
+     2700
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "door-frame-rear",
+    "surface": "greenhouse",
+    "segments": [
+     "g_side"
+    ],
+    "u": [
+     2700,
+     3550
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "c-pillar",
+    "surface": "greenhouse",
+    "segments": [
+     "g_side"
+    ],
+    "mirror": "pair"
+   },
+   {
+    "id": "roof-glass",
+    "surface": "greenhouse",
+    "segments": [
+     "g_roof",
+     "g_edge"
+    ],
+    "poly_top": [
+     [
+      2250,
+      0
+     ],
+     [
+      3190,
+      0
+     ],
+     [
+      3190,
+      560
+     ],
+     [
+      2250,
+      560
+     ]
+    ]
+   },
+   {
+    "id": "roof",
+    "surface": "greenhouse"
+   },
+   {
+    "id": "rear-glass",
+    "surface": "gh_cap",
+    "abs_z": [
+     0,
+     560
+    ],
+    "v": [
+     1480,
+     1770
+    ]
+   },
+   {
+    "id": "cab-back",
+    "surface": "gh_cap"
+   },
+   {
+    "id": "front-fascia",
+    "surface": "front_cap",
+    "v": [
+     760,
+     3000
+    ]
+   },
+   {
+    "id": "front-bumper",
+    "surface": "front_cap"
+   },
+   {
+    "id": "tailgate",
+    "surface": "rear_cap",
+    "v": [
+     760,
+     3000
+    ]
+   },
+   {
+    "id": "rear-bumper",
+    "surface": "rear_cap"
+   }
+  ],
+  "seams": {
+   "front_v_scale": 0.975,
+   "rear_v_scale": 0.97,
+   "views": {
+    "side": {
+     "skip_circles": true,
+     "step": 12,
+     "width": 3,
+     "lift": 0.6
+    },
+    "top": {
+     "step": 15,
+     "width": 3,
+     "lift": 0.6
+    },
+    "rear": {
+     "step": 10,
+     "width": 3,
+     "lift": 0.6
+    }
+   },
+   "keep_tol": 22,
+   "keep_near": {
+    "side": [
+     [
+      [
+       1395,
+       1360
+      ],
+      [
+       2585,
+       1360
+      ],
+      [
+       2582,
+       1150
+      ],
+      [
+       2575,
+       800
+      ],
+      [
+       2592,
+       405
+      ],
+      [
+       1420,
+       405
+      ],
+      [
+       1382,
+       800
+      ],
+      [
+       1372,
+       1000
+      ],
+      [
+       1388,
+       1290
+      ],
+      [
+       1395,
+       1360
+      ]
+     ],
+     [
+      [
+       2600,
+       1360
+      ],
+      [
+       3550,
+       1360
+      ],
+      [
+       3555,
+       1320
+      ],
+      [
+       3530,
+       1200
+      ],
+      [
+       3460,
+       1090
+      ],
+      [
+       3330,
+       920
+      ],
+      [
+       3220,
+       770
+      ],
+      [
+       3140,
+       420
+      ],
+      [
+       2602,
+       408
+      ],
+      [
+       2600,
+       1360
+      ]
+     ],
+     [
+      [
+       3545,
+       1214
+      ],
+      [
+       3800,
+       1214
+      ],
+      [
+       3880,
+       1180
+      ],
+      [
+       3960,
+       1110
+      ],
+      [
+       4030,
+       1045
+      ],
+      [
+       3950,
+       950
+      ],
+      [
+       3870,
+       850
+      ],
+      [
+       3800,
+       720
+      ],
+      [
+       3745,
+       610
+      ],
+      [
+       3215,
+       605
+      ],
+      [
+       3330,
+       920
+      ],
+      [
+       3460,
+       1090
+      ],
+      [
+       3530,
+       1200
+      ],
+      [
+       3545,
+       1214
+      ]
+     ],
+     [
+      [
+       1395,
+       1300
+      ],
+      [
+       3555,
+       1336
+      ]
+     ]
+    ],
+    "top": [
+     [
+      [
+       120,
+       700
+      ],
+      [
+       1330,
+       700
+      ]
+     ],
+     [
+      [
+       120,
+       -700
+      ],
+      [
+       1330,
+       -700
+      ]
+     ],
+     [
+      [
+       120,
+       700
+      ],
+      [
+       120,
+       -700
+      ]
+     ]
+    ],
+    "rear": [
+     [
+      [
+       -733,
+       760
+      ],
+      [
+       733,
+       760
+      ],
+      [
+       733,
+       1365
+      ],
+      [
+       -733,
+       1365
+      ],
+      [
+       -733,
+       760
+      ]
+     ]
+    ]
+   }
+  },
+  "side_breaks_v": [
+   412,
+   607,
+   770,
+   1212
+  ],
+  "cap_breaks": {
+   "v": [
+    760,
+    1480,
+    1770
+   ],
+   "abs_z": [
+    560
+   ]
+  },
+  "sculpt": {
+   "notes": "Curves traced from DWG side view via tools/ingest/chain-curves.mjs (u = side-view mm from nose, v = height). Arch flare band (opening -> flare_edge) stays proud; the plan envelope already contains the flare, so the surrounding surface is pulled in by `amount`, blending to flush at `outer`. Regions inset the surface below a traced line. Amounts from photo reference brief (ingest/reference-brief.md) where available, otherwise estimated.",
+   "arches": [
+    {
+     "axle": "front",
+     "center_uv": [
+      840,
+      435
+     ],
+     "opening": [
+      [
+       307,
+       427
+      ],
+      [
+       320,
+       493
+      ],
+      [
+       335,
+       558
+      ],
+      [
+       352,
+       623
+      ],
+      [
+       371,
+       688
+      ],
+      [
+       393,
+       751
+      ],
+      [
+       418,
+       813
+      ],
+      [
+       450,
+       869
+      ],
+      [
+       495,
+       914
+      ],
+      [
+       555,
+       943
+      ],
+      [
+       622,
+       958
+      ],
+      [
+       691,
+       966
+      ],
+      [
+       760,
+       971
+      ],
+      [
+       828,
+       973
+      ],
+      [
+       897,
+       973
+      ],
+      [
+       964,
+       971
+      ],
+      [
+       1030,
+       963
+      ],
+      [
+       1094,
+       944
+      ],
+      [
+       1153,
+       909
+      ],
+      [
+       1199,
+       862
+      ],
+      [
+       1232,
+       807
+      ],
+      [
+       1263,
+       747
+      ],
+      [
+       1291,
+       686
+      ],
+      [
+       1316,
+       624
+      ],
+      [
+       1338,
+       561
+      ],
+      [
+       1358,
+       497
+      ],
+      [
+       1375,
+       433
+      ],
+      [
+       1389,
+       368
+      ]
+     ],
+     "flare_edge": [
+      [
+       246,
+       415
+      ],
+      [
+       260,
+       480
+      ],
+      [
+       275,
+       544
+      ],
+      [
+       291,
+       608
+      ],
+      [
+       309,
+       672
+      ],
+      [
+       329,
+       735
+      ],
+      [
+       354,
+       795
+      ],
+      [
+       384,
+       854
+      ],
+      [
+       418,
+       911
+      ],
+      [
+       463,
+       960
+      ],
+      [
+       525,
+       987
+      ],
+      [
+       589,
+       1002
+      ],
+      [
+       658,
+       1011
+      ],
+      [
+       718,
+       1015
+      ],
+      [
+       778,
+       1018
+      ],
+      [
+       839,
+       1018
+      ],
+      [
+       899,
+       1018
+      ],
+      [
+       960,
+       1014
+      ],
+      [
+       1020,
+       1009
+      ],
+      [
+       1088,
+       998
+      ],
+      [
+       1151,
+       975
+      ],
+      [
+       1205,
+       938
+      ],
+      [
+       1247,
+       886
+      ],
+      [
+       1279,
+       828
+      ],
+      [
+       1308,
+       769
+      ],
+      [
+       1334,
+       709
+      ],
+      [
+       1359,
+       649
+      ],
+      [
+       1389,
+       595
+      ]
+     ],
+     "outer": [
+      [
+       304,
+       829
+      ],
+      [
+       344,
+       881
+      ],
+      [
+       378,
+       937
+      ],
+      [
+       420,
+       988
+      ],
+      [
+       477,
+       1026
+      ],
+      [
+       544,
+       1044
+      ],
+      [
+       612,
+       1055
+      ],
+      [
+       681,
+       1062
+      ],
+      [
+       751,
+       1065
+      ],
+      [
+       821,
+       1067
+      ],
+      [
+       881,
+       1067
+      ],
+      [
+       951,
+       1065
+      ],
+      [
+       1010,
+       1061
+      ],
+      [
+       1080,
+       1054
+      ],
+      [
+       1147,
+       1036
+      ],
+      [
+       1207,
+       1006
+      ],
+      [
+       1253,
+       962
+      ],
+      [
+       1288,
+       908
+      ],
+      [
+       1320,
+       851
+      ],
+      [
+       1351,
+       796
+      ],
+      [
+       1376,
+       774
+      ],
+      [
+       1400,
+       700
+      ],
+      [
+       1420,
+       600
+      ]
+     ],
+     "amount": 30,
+     "u_ramp": 160,
+     "provenance": "source_file curves; proud amounts photo_measured (reference-brief)",
+     "lip_proud": 0
+    },
+    {
+     "axle": "rear",
+     "center_uv": [
+      4430,
+      437
+     ],
+     "opening": [
+      [
+       3899,
+       398
+      ],
+      [
+       3906,
+       436
+      ],
+      [
+       3920,
+       501
+      ],
+      [
+       3936,
+       565
+      ],
+      [
+       3953,
+       629
+      ],
+      [
+       3973,
+       693
+      ],
+      [
+       3994,
+       755
+      ],
+      [
+       4020,
+       814
+      ],
+      [
+       4054,
+       870
+      ],
+      [
+       4096,
+       921
+      ],
+      [
+       4154,
+       955
+      ],
+      [
+       4221,
+       970
+      ],
+      [
+       4290,
+       978
+      ],
+      [
+       4359,
+       983
+      ],
+      [
+       4428,
+       985
+      ],
+      [
+       4498,
+       986
+      ],
+      [
+       4568,
+       987
+      ],
+      [
+       4637,
+       981
+      ],
+      [
+       4706,
+       969
+      ],
+      [
+       4763,
+       936
+      ],
+      [
+       4806,
+       887
+      ],
+      [
+       4837,
+       830
+      ],
+      [
+       4865,
+       770
+      ],
+      [
+       4891,
+       710
+      ],
+      [
+       4912,
+       648
+      ],
+      [
+       4931,
+       585
+      ],
+      [
+       4946,
+       522
+      ],
+      [
+       4956,
+       458
+      ]
+     ],
+     "flare_edge": [
+      [
+       3839,
+       634
+      ],
+      [
+       3893,
+       669
+      ],
+      [
+       3918,
+       730
+      ],
+      [
+       3943,
+       790
+      ],
+      [
+       3971,
+       850
+      ],
+      [
+       4007,
+       906
+      ],
+      [
+       4051,
+       958
+      ],
+      [
+       4108,
+       997
+      ],
+      [
+       4174,
+       1020
+      ],
+      [
+       4243,
+       1032
+      ],
+      [
+       4312,
+       1037
+      ],
+      [
+       4382,
+       1039
+      ],
+      [
+       4451,
+       1041
+      ],
+      [
+       4520,
+       1042
+      ],
+      [
+       4589,
+       1041
+      ],
+      [
+       4657,
+       1034
+      ],
+      [
+       4725,
+       1022
+      ],
+      [
+       4785,
+       991
+      ],
+      [
+       4832,
+       943
+      ],
+      [
+       4871,
+       887
+      ],
+      [
+       4905,
+       829
+      ],
+      [
+       4936,
+       772
+      ],
+      [
+       4964,
+       715
+      ]
+     ],
+     "outer": [
+      [
+       3804,
+       634
+      ],
+      [
+       3807,
+       642
+      ],
+      [
+       3829,
+       703
+      ],
+      [
+       3852,
+       763
+      ],
+      [
+       3876,
+       823
+      ],
+      [
+       3904,
+       881
+      ],
+      [
+       3938,
+       937
+      ],
+      [
+       3980,
+       989
+      ],
+      [
+       4033,
+       1032
+      ],
+      [
+       4095,
+       1062
+      ],
+      [
+       4154,
+       1078
+      ],
+      [
+       4213,
+       1088
+      ],
+      [
+       4283,
+       1094
+      ],
+      [
+       4352,
+       1098
+      ],
+      [
+       4422,
+       1100
+      ],
+      [
+       4492,
+       1100
+      ],
+      [
+       4561,
+       1099
+      ],
+      [
+       4630,
+       1098
+      ],
+      [
+       4699,
+       1088
+      ],
+      [
+       4765,
+       1072
+      ],
+      [
+       4823,
+       1041
+      ],
+      [
+       4869,
+       995
+      ],
+      [
+       4912,
+       943
+      ],
+      [
+       4946,
+       887
+      ],
+      [
+       4998,
+       855
+      ]
+     ],
+     "amount": 30,
+     "u_ramp": 160,
+     "provenance": "source_file curves; proud amounts photo_measured (reference-brief)",
+     "lip_proud": 0
+    }
+   ],
+   "regions": [
+    {
+     "id": "door-lower-sculpt",
+     "below_line": [
+      [
+       1307,
+       771
+      ],
+      [
+       3102,
+       812
+      ],
+      [
+       3170,
+       819
+      ],
+      [
+       3236,
+       840
+      ],
+      [
+       3292,
+       877
+      ],
+      [
+       3342,
+       922
+      ],
+      [
+       3385,
+       974
+      ],
+      [
+       3426,
+       1028
+      ],
+      [
+       3466,
+       1081
+      ],
+      [
+       3504,
+       1135
+      ],
+      [
+       3539,
+       1190
+      ],
+      [
+       3567,
+       1250
+      ]
+     ],
+     "u": [
+      1330,
+      3560
+     ],
+     "u_ramp": 60,
+     "offset": -18,
+     "blend": 6,
+     "provenance": "source_file line; tuck 18 mm by Y~620 photo_measured",
+     "ramp": 180
+    },
+    {
+     "id": "rocker-tuck",
+     "below_line": [
+      [
+       1389,
+       595
+      ],
+      [
+       3839,
+       634
+      ]
+     ],
+     "u": [
+      1400,
+      3830
+     ],
+     "u_ramp": 40,
+     "offset": -4,
+     "blend": 10,
+     "provenance": "source_file line; depth estimated"
+    }
+   ]
+  },
+  "greenhouse_step_u": 8,
+  "front_relief": {
+   "notes": "Front face relief from reference image (front 3/4 of R1T): recessed mesh grille band, gently concave fascia below the light bar, protruding black bumper, receding skid panel. dx in mm along X (negative = recessed).",
+   "max_edge": 7,
+   "edge_fade": 0,
+   "plan_sweep": 0,
+   "profile": [
+    [
+     300,
+     -55
+    ],
+    [
+     420,
+     -40
+    ],
+    [
+     460,
+     -12
+    ],
+    [
+     500,
+     0
+    ],
+    [
+     618,
+     0
+    ],
+    [
+     640,
+     -20
+    ],
+    [
+     660,
+     -44
+    ],
+    [
+     748,
+     -44
+    ],
+    [
+     768,
+     -20
+    ],
+    [
+     790,
+     0
+    ],
+    [
+     840,
+     -5
+    ],
+    [
+     920,
+     -11
+    ],
+    [
+     1000,
+     -12
+    ],
+    [
+     1070,
+     -6
+    ],
+    [
+     1110,
+     0
+    ],
+    [
+     1400,
+     0
+    ]
+   ],
+   "provenance": "photo_measured (user-supplied reference image); depths estimated ±15 mm",
+   "cap_breaks": {
+    "v": [
+     760
+    ],
+    "abs_z": []
+   },
+   "wrap_u": 320,
+   "plan_bulge": 90
+  },
+  "extra_stations_u": [
+   235.5,
+   236.5,
+   209.5,
+   210.5
+  ]
+ },
+ "assemblies": [
+  {
+   "id": "frame",
+   "name": "Frame / skateboard"
+  },
+  {
+   "id": "body_in_white",
+   "name": "Body in white"
+  },
+  {
+   "id": "interior",
+   "name": "Interior"
+  },
+  {
+   "id": "closures",
+   "name": "Closures"
+  },
+  {
+   "id": "exterior_body",
+   "name": "Exterior body panels"
+  },
+  {
+   "id": "exterior_trim",
+   "name": "Exterior trim"
+  },
+  {
+   "id": "glass_and_lighting",
+   "name": "Glass and lighting"
+  },
+  {
+   "id": "wheels_tires",
+   "name": "Wheels and tires"
+  }
+ ],
+ "coverage_omitted": [
+  {
+   "category": "spare tire",
+   "reason": "R1T ships without a full-size spare in the modelled configuration"
+  },
+  {
+   "category": "HVAC ducting, wiring harnesses, fasteners",
+   "reason": "below L2 detail target"
+  },
+  {
+   "category": "grab handles, speaker grilles",
+   "reason": "below L2 detail target; candidates for L3"
+  }
+ ],
+ "explode": {
+  "frame": [
+   0,
+   -900,
+   0
+  ],
+  "body_in_white": [
+   0,
+   -350,
+   0
+  ],
+  "interior": [
+   0,
+   600,
+   0
+  ],
+  "closures": [
+   0,
+   1300,
+   0
+  ],
+  "exterior_body": [
+   0,
+   1300,
+   0
+  ],
+  "exterior_trim": [
+   0,
+   1300,
+   0
+  ],
+  "glass_and_lighting": [
+   0,
+   1500,
+   0
+  ],
+  "wheels_tires": [
+   0,
+   -900,
+   0
+  ]
+ },
+ "materials_ref": "materials.json",
+ "paints_ref": "paints.json",
+ "defaults": {
+  "paint": "paint-solid-gloss-default",
+  "interior": "mat-leather-black"
+ },
+ "options": {
+  "interior_materials": [
+   "mat-leather-black",
+   "mat-leather-ocean",
+   "mat-leather-sand",
+   "mat-fabric-knit"
+  ],
+  "interior_wood": [
+   "mat-wood-open-pore",
+   "mat-wood-ash-light"
+  ],
+  "material_slots": {
+   "seats": {
+    "label": "Seat upholstery",
+    "group": "interior",
+    "default": "mat-leather-black",
+    "choices": [
+     "mat-leather-black",
+     "mat-leather-ocean",
+     "mat-leather-sand",
+     "mat-fabric-knit"
+    ]
+   },
+   "interior_wood": {
+    "label": "Wood trim",
+    "group": "interior",
+    "default": "mat-wood-open-pore",
+    "choices": [
+     "mat-wood-open-pore",
+     "mat-wood-ash-light"
+    ]
+   },
+   "interior_metal": {
+    "label": "Metal accents",
+    "group": "interior",
+    "default": "mat-trim-dark-bronze",
+    "choices": [
+     "mat-trim-dark-bronze",
+     "mat-trim-satin-metal",
+     "mat-chrome"
+    ]
+   },
+   "wheels": {
+    "label": "Wheel finish",
+    "group": "exterior",
+    "default": "mat-wheel-alloy",
+    "choices": [
+     "mat-wheel-alloy",
+     "mat-wheel-black-gloss",
+     "mat-wheel-bronze"
+    ]
+   },
+   "grille": {
+    "label": "Grille mesh",
+    "group": "exterior",
+    "default": "mat-grille-black",
+    "choices": [
+     "mat-grille-black",
+     "mat-trim-satin-metal",
+     "PAINT_ACCENT"
+    ]
+   },
+   "exterior_brightwork": {
+    "label": "Exterior brightwork",
+    "group": "exterior",
+    "default": "mat-trim-satin-metal",
+    "choices": [
+     "mat-trim-satin-metal",
+     "mat-chrome",
+     "mat-trim-anodized-dark"
+    ]
+   },
+   "front_bumper": {
+    "label": "Front bumper",
+    "group": "exterior",
+    "default": "mat-plastic-textured-black",
+    "choices": [
+     "mat-plastic-textured-black",
+     "mat-plastic-gloss-black",
+     "PAINT_ACCENT",
+     "PAINT_BODY"
+    ],
+    "parts": [
+     "front-bumper"
+    ]
+   },
+   "rear_bumper": {
+    "label": "Rear bumper",
+    "group": "exterior",
+    "default": "mat-plastic-textured-black",
+    "choices": [
+     "mat-plastic-textured-black",
+     "mat-plastic-gloss-black",
+     "PAINT_ACCENT",
+     "PAINT_BODY"
+    ],
+    "parts": [
+     "rear-bumper"
+    ]
+   },
+   "rockers": {
+    "label": "Rocker panels",
+    "group": "exterior",
+    "default": "mat-plastic-textured-black",
+    "choices": [
+     "mat-plastic-textured-black",
+     "mat-plastic-gloss-black",
+     "PAINT_ACCENT",
+     "PAINT_BODY"
+    ],
+    "parts": [
+     "rocker-cladding-left",
+     "rocker-cladding-right"
+    ]
+   },
+   "front_fenders": {
+    "label": "Front fenders",
+    "group": "exterior",
+    "default": "PAINT_BODY",
+    "choices": [
+     "PAINT_BODY",
+     "PAINT_ACCENT",
+     "mat-panel-matte-black",
+     "mat-plastic-gloss-black"
+    ],
+    "parts": [
+     "fender-front-left",
+     "fender-front-right"
+    ]
+   },
+   "rear_fenders": {
+    "label": "Rear fenders",
+    "group": "exterior",
+    "default": "PAINT_BODY",
+    "choices": [
+     "PAINT_BODY",
+     "PAINT_ACCENT",
+     "mat-panel-matte-black",
+     "mat-plastic-gloss-black"
+    ],
+    "parts": [
+     "rear-fender-left",
+     "rear-fender-right"
+    ]
+   },
+   "seat_inserts": {
+    "label": "Seat inserts",
+    "group": "interior",
+    "default": "mat-seat-insert",
+    "choices": [
+     "mat-seat-insert",
+     "mat-leather-ocean",
+     "mat-fabric-knit",
+     "mat-leather-sand"
+    ]
+   }
+  },
+  "part_variants": {
+   "side_steps": {
+    "label": "Side steps",
+    "group": "exterior",
+    "default": "none",
+    "choices": {
+     "none": {
+      "label": "None",
+      "parts": []
+     },
+     "boards": {
+      "label": "Running boards",
+      "parts": [
+       "running-board-left",
+       "running-board-right"
+      ]
+     }
+    }
+   },
+   "front_protection": {
+    "label": "Front protection",
+    "group": "exterior",
+    "default": "standard",
+    "choices": {
+     "standard": {
+      "label": "Standard skid strip",
+      "parts": [
+       "front-skid-plate"
+      ]
+     },
+     "offroad": {
+      "label": "Off-road skid guard",
+      "parts": [
+       "front-skid-guard-offroad"
+      ]
+     }
+    }
+   },
+   "rear_steps": {
+    "label": "Rear bumper",
+    "group": "exterior",
+    "default": "standard",
+    "choices": {
+     "standard": {
+      "label": "Standard",
+      "parts": []
+     },
+     "step_pads": {
+      "label": "With step pads",
+      "parts": [
+       "rear-bumper-step-pads"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "lod_target": "L2",
+ "triangle_budget": {
+  "frame": 260000,
+  "body_in_white": 30000,
+  "interior": 200000,
+  "exterior": 750000,
+  "total": 1200000
+ },
+ "lamp_sources": [
+  {
+   "id": "low-beam-left",
+   "function": "low_beam",
+   "type": "spot",
+   "position_mm": [
+    870,
+    950,
+    630
+   ],
+   "direction": [
+    1,
+    -0.13,
+    0.04
+   ],
+   "color": "#fff4e2",
+   "intensity": 180,
+   "distance_m": 45,
+   "angle_deg": 24,
+   "penumbra": 0.55,
+   "side": "left"
+  },
+  {
+   "id": "low-beam-right",
+   "function": "low_beam",
+   "type": "spot",
+   "position_mm": [
+    870,
+    950,
+    -630
+   ],
+   "direction": [
+    1,
+    -0.13,
+    -0.04
+   ],
+   "color": "#fff4e2",
+   "intensity": 180,
+   "distance_m": 45,
+   "angle_deg": 24,
+   "penumbra": 0.55,
+   "side": "right"
+  },
+  {
+   "id": "fog-left",
+   "function": "fog",
+   "type": "spot",
+   "position_mm": [
+    830,
+    700,
+    770
+   ],
+   "direction": [
+    1,
+    -0.12,
+    0.15
+   ],
+   "color": "#ffffff",
+   "intensity": 60,
+   "distance_m": 18,
+   "angle_deg": 38,
+   "penumbra": 0.8,
+   "side": "left"
+  },
+  {
+   "id": "fog-right",
+   "function": "fog",
+   "type": "spot",
+   "position_mm": [
+    830,
+    700,
+    -770
+   ],
+   "direction": [
+    1,
+    -0.12,
+    -0.15
+   ],
+   "color": "#ffffff",
+   "intensity": 60,
+   "distance_m": 18,
+   "angle_deg": 38,
+   "penumbra": 0.8,
+   "side": "right"
+  },
+  {
+   "id": "drl-glow-left",
+   "function": "drl",
+   "type": "point",
+   "position_mm": [
+    930,
+    1000,
+    630
+   ],
+   "color": "#eef4ff",
+   "intensity": 1.2,
+   "distance_m": 2.5,
+   "side": "left"
+  },
+  {
+   "id": "drl-glow-right",
+   "function": "drl",
+   "type": "point",
+   "position_mm": [
+    930,
+    1000,
+    -630
+   ],
+   "color": "#eef4ff",
+   "intensity": 1.2,
+   "distance_m": 2.5,
+   "side": "right"
+  },
+  {
+   "id": "tail-glow-left",
+   "function": "tail",
+   "type": "point",
+   "position_mm": [
+    -4680,
+    1000,
+    850
+   ],
+   "color": "#ff2020",
+   "intensity": 1.2,
+   "distance_m": 2.5,
+   "side": "left"
+  },
+  {
+   "id": "tail-glow-right",
+   "function": "tail",
+   "type": "point",
+   "position_mm": [
+    -4680,
+    1000,
+    -850
+   ],
+   "color": "#ff2020",
+   "intensity": 1.2,
+   "distance_m": 2.5,
+   "side": "right"
+  },
+  {
+   "id": "brake-glow-left",
+   "function": "brake",
+   "type": "point",
+   "position_mm": [
+    -4680,
+    1050,
+    700
+   ],
+   "color": "#ff2020",
+   "intensity": 4,
+   "distance_m": 4,
+   "side": "left"
+  },
+  {
+   "id": "brake-glow-right",
+   "function": "brake",
+   "type": "point",
+   "position_mm": [
+    -4680,
+    1050,
+    -700
+   ],
+   "color": "#ff2020",
+   "intensity": 4,
+   "distance_m": 4,
+   "side": "right"
+  },
+  {
+   "id": "reverse-left",
+   "function": "reverse",
+   "type": "spot",
+   "position_mm": [
+    -4620,
+    905,
+    850
+   ],
+   "direction": [
+    -1,
+    -0.25,
+    0
+   ],
+   "color": "#ffffff",
+   "intensity": 50,
+   "distance_m": 12,
+   "angle_deg": 45,
+   "penumbra": 0.8,
+   "side": "left"
+  },
+  {
+   "id": "reverse-right",
+   "function": "reverse",
+   "type": "spot",
+   "position_mm": [
+    -4620,
+    905,
+    -850
+   ],
+   "direction": [
+    -1,
+    -0.25,
+    0
+   ],
+   "color": "#ffffff",
+   "intensity": 50,
+   "distance_m": 12,
+   "angle_deg": 45,
+   "penumbra": 0.8,
+   "side": "right"
+  }
+ ],
+ "lamp_sources_notes": "Positions from DWG lamp outlines (front/rear views); intensities are artistic (three.js physical units)."
+}

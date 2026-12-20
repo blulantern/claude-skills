@@ -1,0 +1,7 @@
+# Not skills: scratch work, eval runs, backups, synced copies, trash
+.trash/
+synced/
+_bugproj-tmp/
+automobile-3d-model-workspace/
+*.tgz
+node_modules/

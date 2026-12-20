@@ -1,0 +1,18 @@
+/* Outline loader (js/outline-loader.js): lights running along a model's (invisible) side-view outline while it loads */
+.outline-loader { display: grid; justify-items: center; gap: 14px; width: min(560px, 82%); pointer-events: none; }
+.outline-loader[hidden] { display: none; }
+.ol-svg { width: 100%; height: auto; overflow: visible; }
+.ol-svg path, .ol-svg circle { fill: none; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.ol-static { stroke: var(--accent); stroke-opacity: .35; stroke-width: 1.5; }   /* reduced motion only */
+.ol-head { stroke: #fff; stroke-width: 4.5; }
+.ol-tail-1 { stroke: #d9f0ff; stroke-width: 4; }
+.ol-tail-2 { stroke: var(--accent); stroke-opacity: .9; stroke-width: 3.5; }
+.ol-tail-3 { stroke: var(--accent); stroke-opacity: .55; stroke-width: 3; }
+.ol-tail-4 { stroke: var(--accent); stroke-opacity: .25; stroke-width: 2.5; }
+.ol-wheel-light { stroke: var(--accent); stroke-opacity: 1; stroke-width: 3; }
+.ol-label { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+/* no outline file yet: a small spinner above the label */
+.outline-loader.ol-none .ol-svg { display: none; }
+.outline-loader.ol-none::before { content: ""; width: 28px; height: 28px; border-radius: 50%; border: 2px solid var(--surface-3); border-top-color: var(--accent); animation: ol-spin 1s linear infinite; }
+@keyframes ol-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .outline-loader.ol-none::before { animation: none; } }

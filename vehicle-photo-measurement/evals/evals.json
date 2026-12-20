@@ -1,0 +1,29 @@
+{
+ "skill_name": "vehicle-photo-measurement",
+ "evals": [
+  {
+   "id": 1,
+   "prompt": "In /home/jfox/Projects/porsche model/models/porsche-911-gt3/sources/photos there are white, silver and black versions of the same configurator shots of a 911 GT3. Without using any 3D model, tell me where the headlamp centre, the mirror's outer edge and the base of the windshield are in mm (front axle at the origin, ground at 0), and how confident you are in each.",
+   "expected_output": "Recovers cameras per view; uses colour differencing for masks; measures with rays at each feature's depth; flags the windshield base as unobservable from the side (needs a 3/4 view); numbers within ~2-4 % of the reference (headlamp centre ~678 high, ~711-745 lateral; mirror outer ~1010; windshield base u ~1360-1400) with stated error bars.",
+   "files": []
+  },
+  {
+   "id": 2,
+   "prompt": "I have a 911 GT3 GLB (reverse-engineer/source/911 gt3.glb in the porsche model project). I don't want to depend on a GLB for the next car. Use it as a standard to work out what the different cues in my photos (outline edges, dark lines, highlights in each paint) actually correspond to on the real car, so we can measure future cars from photos alone.",
+   "expected_output": "Validates and aligns the GLB against the photo cameras; renders true depth/normals through those cameras; reports where each cue originates (side roof edge = shoulder ~0.29 B off centreline, end-view outlines from the haunch/fender stations, hidden windshield base), the highlight informativeness per paint, line-cue precision/recall and ortho-scale bias; writes the results as normalised rules with residual errors into the cue dictionary; does NOT just copy GLB sections into the build.",
+   "files": []
+  },
+  {
+   "id": 3,
+   "prompt": "my porsche model (models/porsche-911-gt3/build) looks off next to the photos - can you score every exterior part against the photos and tell me which ones are worst and why?",
+   "expected_output": "Camera-matched part-ID renders, material-agreement scores per part with confidence, unobserved parts listed separately, error maps, concrete causes for the worst parts.",
+   "files": []
+  },
+  {
+   "id": 4,
+   "prompt": "New project: I only have side, front, rear and 3/4 configurator photos of a car in two colours, no CAD and no 3D model. How high is the roof centreline, where does the windshield start, and how wide is the body at the belt? Give numbers with error bars and say which image cue each one came from.",
+   "expected_output": "Photo-only: recovers cameras; for each answer names the cue read, translates it with the cue dictionary (side roof edge is the shoulder, not centreline -> crown correction; windshield base hidden in the side view -> cowl shut line in front/3/4 or the FA + 1.0 r prior; belt width not observable from a single silhouette -> 3/4 rays or the 0.80-0.92 B prior with low confidence); states residual errors and confidences from the dictionary.",
+   "files": []
+  }
+ ]
+}
